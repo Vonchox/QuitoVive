@@ -44,7 +44,7 @@ Las ilustraciones son de categoría. Las reservas y las entradas se consultan co
 
 ## Lugares de Quito
 
-El catálogo de **Explorar** se edita en `src/content/places.json`. Cada ficha tiene una fuente y fecha de revisión. En `hours`, los días van de 0 (domingo) a 6 (sábado). En `exceptions`, una fecha puede sustituir el horario habitual o cerrarse con `null`. Deja sin horario las fichas pendientes de verificación.
+El catálogo de **Explorar** se edita en `src/content/places.json`. Cada ficha tiene una fuente y fecha de revisión. En `hours`, los días van de 0 (domingo) a 6 (sábado). En `exceptions`, una fecha puede sustituir el horario habitual o cerrarse con `null`. Deja sin horario las fichas pendientes de verificación. Se pueden añadir imágenes con texto alternativo, autor, licencia y enlace a la ficha de origen; si la imagen falla, se muestra el arte de categoría. Las búsquedas de Google Maps son enlaces para consultar resultados actuales, no datos importados al catálogo.
 
 `npm run scrape:places` compara los horarios semanales de los cinco espacios de la Fundación Museos de la Ciudad y muestra propuestas en el registro del flujo semanal. Aplica los cambios revisados en el catálogo. Los comunicados de feriado y las actividades fechadas de museos se revisan al editar las fichas.
 

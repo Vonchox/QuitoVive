@@ -17,6 +17,15 @@ export const placeSchema = z.object({
   admission: z.number().nonnegative().optional(),
   consumption: z.boolean().optional(),
   note: z.string().optional(),
+  image: z.object({
+    url: z.url().refine(url => url.startsWith('https://')),
+    alt: z.string().min(1),
+    caption: z.string().optional(),
+    credit: z.string().min(1),
+    license: z.string().min(1),
+    licenseUrl: z.url().refine(url => url.startsWith('https://')),
+    sourceUrl: z.url().refine(url => url.startsWith('https://')),
+  }).optional(),
   source: z.object({
     url: z.url().refine(url => url.startsWith('https://')),
     checked: z.iso.date(),

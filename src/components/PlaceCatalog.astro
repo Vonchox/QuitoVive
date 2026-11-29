@@ -2,7 +2,7 @@
 import Shell from '../layouts/Shell.astro';
 import EventVisual from './EventVisual.astro';
 import { placeList } from '../lib/catalog';
-import { mapLink, placeCategories, placeVisual, weeklyHours } from '../lib/places.mjs';
+import { mapCategoryLink, mapLink, placeCategories, placeVisual, weeklyHours } from '../lib/places.mjs';
 import { formatDate } from '../lib/dates.mjs';
 import { sitePath } from '../lib/paths';
 
@@ -20,6 +20,7 @@ const places = (await placeList()).filter(place => !category || place.data.categ
       <a href={sitePath('explorar/')} aria-current={!category ? 'page' : undefined}>Todos</a>
       {Object.entries(placeCategories).map(([id, name]) =>
         <a href={sitePath('explorar/' + id + '/')} aria-current={id === category ? 'page' : undefined}>{name}</a>)}
+      <a class="place-map-search" href={mapCategoryLink(category)} target="_blank" rel="noopener noreferrer">Ver más en Google Maps ↗</a>
     </nav>
     <div class="cards">
       {places.map(({ id, data }) => {
@@ -36,6 +37,7 @@ const places = (await placeList()).filter(place => !category || place.data.categ
               <dt>Costo</dt><dd>{data.consumption ? 'Según consumo' : data.admission === undefined ? 'Consultar entrada' : data.admission === 0 ? 'Sin costo de ingreso' : `USD ${data.admission.toFixed(2)} por persona`}</dd>
             </dl>
             {data.note && <p>{data.note}</p>}
+            {data.image && <small class="place-image-credit">{data.image.caption && <>{data.image.caption} · </>}Foto: <a href={data.image.sourceUrl} target="_blank" rel="noopener noreferrer">{data.image.credit}</a> · <a href={data.image.licenseUrl} target="_blank" rel="noopener noreferrer">{data.image.license}</a></small>}
             <div class="place-links">
               <a class="text-link" href={mapLink(data.title + ', ' + data.address)} target="_blank" rel="noopener noreferrer">Cómo llegar ↗</a>
               <a class="text-link" href={data.source.url} target="_blank" rel="noopener noreferrer">Ver fuente ↗</a>

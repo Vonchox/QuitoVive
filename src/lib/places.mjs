@@ -17,11 +17,16 @@ export const placeLabels = {
 const placeArt = { museos: 'Arte', cafeterias: 'Talleres', librerias: 'Cine', bibliotecas: 'Cine', turismo: 'Patrimonio' };
 
 export function placeVisual(data) {
-  return { category: placeArt[data.categories[0]] };
+  return { category: placeArt[data.categories[0]], image: data.image };
 }
 
 export function mapLink(location) {
   return 'https://www.google.com/maps/search/?api=1&query=' + encodeURIComponent(location + ', Quito, Ecuador');
+}
+
+export function mapCategoryLink(category) {
+  const query = category ? placeCategories[category] + ' en Quito, Ecuador' : 'lugares turísticos, librerías y cafeterías en Quito, Ecuador';
+  return 'https://www.google.com/maps/search/?api=1&query=' + encodeURIComponent(query);
 }
 
 export function placeHours(data, date) {

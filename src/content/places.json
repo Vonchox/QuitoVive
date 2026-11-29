@@ -10,16 +10,48 @@
     "address": "García Moreno y Rocafuerte",
     "durationMinutes": 75,
     "hours": {
-      "0": { "open": "09:00", "close": "17:30", "lastEntry": "16:30" },
-      "2": { "open": "08:30", "close": "16:30", "lastEntry": "16:00" },
-      "3": { "open": "08:30", "close": "16:30", "lastEntry": "16:00" },
-      "4": { "open": "08:30", "close": "16:30", "lastEntry": "16:00" },
-      "5": { "open": "08:30", "close": "16:30", "lastEntry": "16:00" },
-      "6": { "open": "09:30", "close": "19:00", "lastEntry": "18:00" }
+      "0": {
+        "open": "09:00",
+        "close": "17:30",
+        "lastEntry": "16:30"
+      },
+      "2": {
+        "open": "08:30",
+        "close": "16:30",
+        "lastEntry": "16:00"
+      },
+      "3": {
+        "open": "08:30",
+        "close": "16:30",
+        "lastEntry": "16:00"
+      },
+      "4": {
+        "open": "08:30",
+        "close": "16:30",
+        "lastEntry": "16:00"
+      },
+      "5": {
+        "open": "08:30",
+        "close": "16:30",
+        "lastEntry": "16:00"
+      },
+      "6": {
+        "open": "09:30",
+        "close": "19:00",
+        "lastEntry": "18:00"
+      }
     },
     "source": {
       "url": "https://fundacionmuseosquito.gob.ec/museo-de-la-ciudad/",
       "checked": "2026-11-28"
+    },
+    "image": {
+      "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Museo%20de%20la%20Ciudad%2C%20Quito%20(museum)%20ba3.JPG?width=960",
+      "alt": "Patio interior del Museo de la Ciudad de Quito",
+      "credit": "David Adam Kess / Wikimedia Commons",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Museo_de_la_Ciudad%2C_Quito_(museum)_ba3.JPG"
     }
   },
   {
@@ -33,16 +65,48 @@
     "address": "García Moreno y Rocafuerte",
     "durationMinutes": 60,
     "hours": {
-      "0": { "open": "09:30", "close": "17:30", "lastEntry": "17:00" },
-      "2": { "open": "09:30", "close": "17:30", "lastEntry": "17:00" },
-      "3": { "open": "09:30", "close": "17:30", "lastEntry": "17:00" },
-      "4": { "open": "09:30", "close": "17:30", "lastEntry": "17:00" },
-      "5": { "open": "09:30", "close": "19:00", "lastEntry": "18:30" },
-      "6": { "open": "11:00", "close": "19:00", "lastEntry": "18:30" }
+      "0": {
+        "open": "09:30",
+        "close": "17:30",
+        "lastEntry": "17:00"
+      },
+      "2": {
+        "open": "09:30",
+        "close": "17:30",
+        "lastEntry": "17:00"
+      },
+      "3": {
+        "open": "09:30",
+        "close": "17:30",
+        "lastEntry": "17:00"
+      },
+      "4": {
+        "open": "09:30",
+        "close": "17:30",
+        "lastEntry": "17:00"
+      },
+      "5": {
+        "open": "09:30",
+        "close": "19:00",
+        "lastEntry": "18:30"
+      },
+      "6": {
+        "open": "11:00",
+        "close": "19:00",
+        "lastEntry": "18:30"
+      }
     },
     "source": {
       "url": "https://fundacionmuseosquito.gob.ec/museo-del-carmen-alto/",
       "checked": "2026-11-28"
+    },
+    "image": {
+      "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Iglesia%20y%20Museo%20del%20Carmen%20Alto%2C%20Quito.png?width=960",
+      "alt": "Iglesia y Museo del Carmen Alto en Quito",
+      "credit": "PPazo1995 / Wikimedia Commons",
+      "license": "CC BY 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by/4.0/",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Iglesia_y_Museo_del_Carmen_Alto%2C_Quito.png"
     }
   },
   {
@@ -58,20 +122,62 @@
     "admission": 4,
     "note": "Tarifa general de adulto. El museo publica descuentos y horarios especiales.",
     "exceptions": {
-      "2026-12-05": { "open": "09:00", "close": "17:00", "lastEntry": "16:00", "admission": 0 },
-      "2026-12-06": { "open": "09:00", "close": "17:00", "lastEntry": "16:00", "admission": 1 },
-      "2026-12-07": { "open": "09:00", "close": "17:00", "lastEntry": "16:00" }
+      "2026-12-05": {
+        "open": "09:00",
+        "close": "17:00",
+        "lastEntry": "16:00",
+        "admission": 0
+      },
+      "2026-12-06": {
+        "open": "09:00",
+        "close": "17:00",
+        "lastEntry": "16:00",
+        "admission": 1
+      },
+      "2026-12-07": {
+        "open": "09:00",
+        "close": "17:00",
+        "lastEntry": "16:00"
+      }
     },
     "hours": {
-      "0": { "open": "09:00", "close": "17:00", "lastEntry": "16:00" },
-      "3": { "open": "08:00", "close": "16:00", "lastEntry": "15:00" },
-      "4": { "open": "08:00", "close": "16:00", "lastEntry": "15:00" },
-      "5": { "open": "08:00", "close": "16:00", "lastEntry": "15:00" },
-      "6": { "open": "09:00", "close": "17:00", "lastEntry": "16:00" }
+      "0": {
+        "open": "09:00",
+        "close": "17:00",
+        "lastEntry": "16:00"
+      },
+      "3": {
+        "open": "08:00",
+        "close": "16:00",
+        "lastEntry": "15:00"
+      },
+      "4": {
+        "open": "08:00",
+        "close": "16:00",
+        "lastEntry": "15:00"
+      },
+      "5": {
+        "open": "08:00",
+        "close": "16:00",
+        "lastEntry": "15:00"
+      },
+      "6": {
+        "open": "09:00",
+        "close": "17:00",
+        "lastEntry": "16:00"
+      }
     },
     "source": {
       "url": "https://fundacionmuseosquito.gob.ec/museo-interactivo-de-ciencia/",
       "checked": "2026-11-28"
+    },
+    "image": {
+      "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Museo%20Interactivo%20de%20Ciencia%20Quito-Ecuador.jpg?width=960",
+      "alt": "Edificio del Museo Interactivo de Ciencia de Quito",
+      "credit": "María Elisa Campos / Wikimedia Commons",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Museo_Interactivo_de_Ciencia_Quito-Ecuador.jpg"
     }
   },
   {
@@ -86,16 +192,48 @@
     "address": "Barrio El Placer, Oe11-271",
     "durationMinutes": 90,
     "hours": {
-      "0": { "open": "09:00", "close": "17:30", "lastEntry": "16:30" },
-      "2": { "open": "08:00", "close": "16:30", "lastEntry": "15:30" },
-      "3": { "open": "08:00", "close": "16:30", "lastEntry": "15:30" },
-      "4": { "open": "08:00", "close": "16:30", "lastEntry": "15:30" },
-      "5": { "open": "08:00", "close": "16:30", "lastEntry": "15:30" },
-      "6": { "open": "09:00", "close": "17:30", "lastEntry": "16:30" }
+      "0": {
+        "open": "09:00",
+        "close": "17:30",
+        "lastEntry": "16:30"
+      },
+      "2": {
+        "open": "08:00",
+        "close": "16:30",
+        "lastEntry": "15:30"
+      },
+      "3": {
+        "open": "08:00",
+        "close": "16:30",
+        "lastEntry": "15:30"
+      },
+      "4": {
+        "open": "08:00",
+        "close": "16:30",
+        "lastEntry": "15:30"
+      },
+      "5": {
+        "open": "08:00",
+        "close": "16:30",
+        "lastEntry": "15:30"
+      },
+      "6": {
+        "open": "09:00",
+        "close": "17:30",
+        "lastEntry": "16:30"
+      }
     },
     "source": {
       "url": "https://fundacionmuseosquito.gob.ec/yaku-parque-museo-del-agua/",
       "checked": "2026-11-28"
+    },
+    "image": {
+      "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Yaku%20-%20Museo%20del%20Agua.jpg?width=960",
+      "alt": "Yaku, Museo del Agua en Quito",
+      "credit": "Medios Públicos EP (foto: Micaela Ayala) / Wikimedia Commons",
+      "license": "CC BY-SA 2.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by/2.0/",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Yaku_-_Museo_del_Agua.jpg"
     }
   },
   {
@@ -109,15 +247,43 @@
     "address": "Montevideo y Luis Dávila",
     "durationMinutes": 75,
     "hours": {
-      "0": { "open": "10:00", "close": "17:30", "lastEntry": "16:45" },
-      "3": { "open": "10:00", "close": "17:30", "lastEntry": "16:45" },
-      "4": { "open": "10:00", "close": "17:30", "lastEntry": "16:45" },
-      "5": { "open": "10:00", "close": "17:30", "lastEntry": "16:45" },
-      "6": { "open": "10:00", "close": "17:30", "lastEntry": "16:45" }
+      "0": {
+        "open": "10:00",
+        "close": "17:30",
+        "lastEntry": "16:45"
+      },
+      "3": {
+        "open": "10:00",
+        "close": "17:30",
+        "lastEntry": "16:45"
+      },
+      "4": {
+        "open": "10:00",
+        "close": "17:30",
+        "lastEntry": "16:45"
+      },
+      "5": {
+        "open": "10:00",
+        "close": "17:30",
+        "lastEntry": "16:45"
+      },
+      "6": {
+        "open": "10:00",
+        "close": "17:30",
+        "lastEntry": "16:45"
+      }
     },
     "source": {
       "url": "https://fundacionmuseosquito.gob.ec/centro-de-arte-contemporaneo/",
       "checked": "2026-11-28"
+    },
+    "image": {
+      "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Centro%20de%20Arte%20contempor%C3%A1neo%20de%20Quito.jpg?width=960",
+      "alt": "Centro de Arte Contemporáneo de Quito",
+      "credit": "Josuadaniel / Wikimedia Commons",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Centro_de_Arte_contempor%C3%A1neo_de_Quito.jpg"
     }
   },
   {
@@ -131,17 +297,40 @@
     "address": "Cuenca N1-41, entre Bolívar y Rocafuerte",
     "durationMinutes": 75,
     "hours": {
-      "0": { "open": "09:00", "close": "17:00" },
-      "3": { "open": "09:00", "close": "17:00" },
-      "4": { "open": "09:00", "close": "17:00" },
-      "5": { "open": "09:00", "close": "17:00" },
-      "6": { "open": "09:00", "close": "17:00" }
+      "0": {
+        "open": "09:00",
+        "close": "17:00"
+      },
+      "3": {
+        "open": "09:00",
+        "close": "17:00"
+      },
+      "4": {
+        "open": "09:00",
+        "close": "17:00"
+      },
+      "5": {
+        "open": "09:00",
+        "close": "17:00"
+      },
+      "6": {
+        "open": "09:00",
+        "close": "17:00"
+      }
     },
     "admission": 10,
     "note": "Tarifa general de adulto. Lunes y martes con reserva. Consulta descuentos y jornadas gratuitas.",
     "source": {
       "url": "https://alabado.org/planifica-tu-visita/",
       "checked": "2026-11-28"
+    },
+    "image": {
+      "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Quito%20Museo%20Casa%20del%20Alabado%20seen%20from%20Calle%20Cuenca.jpg?width=960",
+      "alt": "Fachada del Museo Casa del Alabado desde la calle Cuenca",
+      "credit": "Ymblanter / Wikimedia Commons",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Quito_Museo_Casa_del_Alabado_seen_from_Calle_Cuenca.jpg"
     }
   },
   {
@@ -155,19 +344,49 @@
     "address": "García Moreno N5-16 y Chile",
     "durationMinutes": 45,
     "hours": {
-      "0": { "open": "07:00", "close": "22:00" },
-      "1": { "open": "07:00", "close": "22:00" },
-      "2": { "open": "07:00", "close": "22:00" },
-      "3": { "open": "07:00", "close": "22:00" },
-      "4": { "open": "07:00", "close": "22:00" },
-      "5": { "open": "07:00", "close": "22:00" },
-      "6": { "open": "07:00", "close": "22:00" }
+      "0": {
+        "open": "07:00",
+        "close": "22:00"
+      },
+      "1": {
+        "open": "07:00",
+        "close": "22:00"
+      },
+      "2": {
+        "open": "07:00",
+        "close": "22:00"
+      },
+      "3": {
+        "open": "07:00",
+        "close": "22:00"
+      },
+      "4": {
+        "open": "07:00",
+        "close": "22:00"
+      },
+      "5": {
+        "open": "07:00",
+        "close": "22:00"
+      },
+      "6": {
+        "open": "07:00",
+        "close": "22:00"
+      }
     },
     "admission": 0,
     "consumption": true,
     "source": {
       "url": "https://www.plazagrandequito.com/cafe-plaza-grande",
       "checked": "2026-11-28"
+    },
+    "image": {
+      "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Sitting%20at%20a%20cafe%20in%20Quito%2C%20Ecuador.jpg?width=960",
+      "alt": "Interior de una cafetería en Quito",
+      "caption": "Imagen referencial; no corresponde necesariamente a este café.",
+      "credit": "Jasmine Nears / Wikimedia Commons",
+      "license": "CC BY-SA 2.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/2.0/",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Sitting_at_a_cafe_in_Quito%2C_Ecuador.jpg"
     }
   },
   {
@@ -185,6 +404,15 @@
     "source": {
       "url": "https://maps.app.goo.gl/QvmsqeykSS3MXeFu6",
       "checked": "2026-11-28"
+    },
+    "image": {
+      "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Sitting%20at%20a%20cafe%20in%20Quito%2C%20Ecuador.jpg?width=960",
+      "alt": "Interior de una cafetería en Quito",
+      "caption": "Imagen referencial; no corresponde a este café.",
+      "credit": "Jasmine Nears / Wikimedia Commons",
+      "license": "CC BY-SA 2.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/2.0/",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Sitting_at_a_cafe_in_Quito%2C_Ecuador.jpg"
     }
   },
   {
@@ -203,6 +431,15 @@
     "source": {
       "url": "https://rayuela.ec/contactos",
       "checked": "2026-11-28"
+    },
+    "image": {
+      "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Libros%20ordenados.jpg?width=960",
+      "alt": "Libros ordenados en estantes de una librería",
+      "caption": "Imagen referencial; no corresponde a esta librería.",
+      "credit": "Nayywen / Wikimedia Commons",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Libros_ordenados.jpg"
     }
   },
   {
@@ -220,6 +457,15 @@
     "source": {
       "url": "https://www.quitoinforma.gob.ec/2021/09/02/libreria-luz-sigue-alumbrando-en-el-centro-historico/",
       "checked": "2026-11-28"
+    },
+    "image": {
+      "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Libros%20ordenados.jpg?width=960",
+      "alt": "Libros ordenados en estantes de una librería",
+      "caption": "Imagen referencial; no corresponde a esta librería.",
+      "credit": "Nayywen / Wikimedia Commons",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Libros_ordenados.jpg"
     }
   },
   {
@@ -233,16 +479,40 @@
     "address": "García Moreno y Eugenio Espejo",
     "durationMinutes": 45,
     "hours": {
-      "1": { "open": "08:00", "close": "16:30" },
-      "2": { "open": "08:00", "close": "16:30" },
-      "3": { "open": "08:00", "close": "16:30" },
-      "4": { "open": "08:00", "close": "16:30" },
-      "5": { "open": "08:00", "close": "16:30" }
+      "1": {
+        "open": "08:00",
+        "close": "16:30"
+      },
+      "2": {
+        "open": "08:00",
+        "close": "16:30"
+      },
+      "3": {
+        "open": "08:00",
+        "close": "16:30"
+      },
+      "4": {
+        "open": "08:00",
+        "close": "16:30"
+      },
+      "5": {
+        "open": "08:00",
+        "close": "16:30"
+      }
     },
     "admission": 0,
     "source": {
       "url": "https://quitoinforma.quito.gob.ec/2025/02/18/asi-se-obtiene-el-carnet-de-las-bibliotecas-municipales/",
       "checked": "2026-11-28"
+    },
+    "image": {
+      "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Biblioteca%20Municipal%20Quito.jpg?width=960",
+      "alt": "Interior de una biblioteca municipal de Quito",
+      "caption": "Foto referencial de biblioteca municipal; puede no corresponder a esta sede.",
+      "credit": "Madamemina / Wikimedia Commons",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Biblioteca_Municipal_Quito.jpg"
     }
   },
   {
@@ -256,16 +526,40 @@
     "address": "Javier Gutiérrez N395 y Junín",
     "durationMinutes": 45,
     "hours": {
-      "1": { "open": "08:00", "close": "16:30" },
-      "2": { "open": "08:00", "close": "16:30" },
-      "3": { "open": "08:00", "close": "16:30" },
-      "4": { "open": "08:00", "close": "16:30" },
-      "5": { "open": "08:00", "close": "16:30" }
+      "1": {
+        "open": "08:00",
+        "close": "16:30"
+      },
+      "2": {
+        "open": "08:00",
+        "close": "16:30"
+      },
+      "3": {
+        "open": "08:00",
+        "close": "16:30"
+      },
+      "4": {
+        "open": "08:00",
+        "close": "16:30"
+      },
+      "5": {
+        "open": "08:00",
+        "close": "16:30"
+      }
     },
     "admission": 0,
     "source": {
       "url": "https://quitoinforma.quito.gob.ec/2025/02/18/asi-se-obtiene-el-carnet-de-las-bibliotecas-municipales/",
       "checked": "2026-11-28"
+    },
+    "image": {
+      "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Biblioteca%20Municipal%20Quito.jpg?width=960",
+      "alt": "Interior de una biblioteca municipal de Quito",
+      "caption": "Foto referencial de biblioteca municipal; puede no corresponder a esta sede.",
+      "credit": "Madamemina / Wikimedia Commons",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Biblioteca_Municipal_Quito.jpg"
     }
   },
   {
@@ -279,86 +573,202 @@
     "address": "Parque El Ejido, av. 6 de Diciembre y Patria",
     "durationMinutes": 45,
     "hours": {
-      "1": { "open": "08:00", "close": "16:30" },
-      "2": { "open": "08:00", "close": "16:30" },
-      "3": { "open": "08:00", "close": "16:30" },
-      "4": { "open": "08:00", "close": "16:30" },
-      "5": { "open": "08:00", "close": "16:30" }
+      "1": {
+        "open": "08:00",
+        "close": "16:30"
+      },
+      "2": {
+        "open": "08:00",
+        "close": "16:30"
+      },
+      "3": {
+        "open": "08:00",
+        "close": "16:30"
+      },
+      "4": {
+        "open": "08:00",
+        "close": "16:30"
+      },
+      "5": {
+        "open": "08:00",
+        "close": "16:30"
+      }
     },
     "admission": 0,
     "source": {
       "url": "https://quitoinforma.quito.gob.ec/2025/02/18/asi-se-obtiene-el-carnet-de-las-bibliotecas-municipales/",
       "checked": "2026-11-28"
+    },
+    "image": {
+      "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Biblioteca%20Municipal%20Quito.jpg?width=960",
+      "alt": "Interior de una biblioteca municipal de Quito",
+      "caption": "Foto referencial de biblioteca municipal; puede no corresponder a esta sede.",
+      "credit": "Madamemina / Wikimedia Commons",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Biblioteca_Municipal_Quito.jpg"
     }
   },
   {
     "id": "tres-gatos",
     "title": "Tres Gatos Cafetería Librería",
-    "categories": ["cafeterias", "librerias"],
+    "categories": [
+      "cafeterias",
+      "librerias"
+    ],
     "summary": "Escoge un libro y haz una pausa para el café en esta casa de La Mariscal.",
     "zone": "El Ejido y La Mariscal",
     "address": "José Tamayo N23-59 y Veintimilla",
     "durationMinutes": 45,
     "hours": {
-      "0": { "open": "15:00", "close": "19:30" },
-      "1": { "open": "09:30", "close": "22:00" },
-      "2": { "open": "09:30", "close": "22:00" },
-      "3": { "open": "09:30", "close": "22:00" },
-      "4": { "open": "09:30", "close": "22:00" },
-      "5": { "open": "09:30", "close": "22:00" },
-      "6": { "open": "09:30", "close": "22:00" }
+      "0": {
+        "open": "15:00",
+        "close": "19:30"
+      },
+      "1": {
+        "open": "09:30",
+        "close": "22:00"
+      },
+      "2": {
+        "open": "09:30",
+        "close": "22:00"
+      },
+      "3": {
+        "open": "09:30",
+        "close": "22:00"
+      },
+      "4": {
+        "open": "09:30",
+        "close": "22:00"
+      },
+      "5": {
+        "open": "09:30",
+        "close": "22:00"
+      },
+      "6": {
+        "open": "09:30",
+        "close": "22:00"
+      }
     },
     "admission": 0,
     "consumption": true,
     "source": {
       "url": "https://www.findglocal.com/EC/Quito/1672352272842260/Tres-Gatos-Cafeter%C3%ADa-Librer%C3%ADa",
       "checked": "2026-11-28"
+    },
+    "image": {
+      "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Sitting%20at%20a%20cafe%20in%20Quito%2C%20Ecuador.jpg?width=960",
+      "alt": "Interior de una cafetería en Quito",
+      "caption": "Imagen referencial; no corresponde a este café librería.",
+      "credit": "Jasmine Nears / Wikimedia Commons",
+      "license": "CC BY-SA 2.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/2.0/",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Sitting_at_a_cafe_in_Quito%2C_Ecuador.jpg"
     }
   },
   {
     "id": "museo-nacional-del-ecuador",
     "title": "Museo Nacional del Ecuador",
-    "categories": ["museos"],
+    "categories": [
+      "museos"
+    ],
     "summary": "Recorre colecciones de arqueología y arte ecuatoriano en la Casa de la Cultura.",
     "zone": "El Ejido y La Mariscal",
     "address": "Av. Patria y av. 6 de Diciembre",
     "durationMinutes": 75,
     "hours": {
-      "0": { "open": "10:00", "close": "16:00" },
-      "2": { "open": "10:00", "close": "17:00" },
-      "3": { "open": "10:00", "close": "17:00" },
-      "4": { "open": "10:00", "close": "17:00" },
-      "5": { "open": "10:00", "close": "17:00" },
-      "6": { "open": "10:00", "close": "17:00" }
+      "0": {
+        "open": "10:00",
+        "close": "16:00"
+      },
+      "2": {
+        "open": "10:00",
+        "close": "17:00"
+      },
+      "3": {
+        "open": "10:00",
+        "close": "17:00"
+      },
+      "4": {
+        "open": "10:00",
+        "close": "17:00"
+      },
+      "5": {
+        "open": "10:00",
+        "close": "17:00"
+      },
+      "6": {
+        "open": "10:00",
+        "close": "17:00"
+      }
     },
     "admission": 0,
     "source": {
       "url": "https://museosquito.gob.ec/espacios/museo-nacional-del-ecuador/",
       "checked": "2026-11-28"
+    },
+    "image": {
+      "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Museo%20Nacional%20del%20Ecuador%20(MUNA)%2C%20ingreso.jpg?width=960",
+      "alt": "Entrada al Museo Nacional del Ecuador",
+      "credit": "Ranoutofusername / Wikimedia Commons",
+      "license": "CC0 1.0",
+      "licenseUrl": "https://creativecommons.org/publicdomain/zero/1.0/",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Museo_Nacional_del_Ecuador_(MUNA)%2C_ingreso.jpg"
     }
   },
   {
     "id": "parque-el-ejido",
     "title": "Parque El Ejido",
-    "categories": ["turismo"],
+    "categories": [
+      "turismo"
+    ],
     "summary": "Pasea entre los árboles del parque junto a la Casa de la Cultura.",
     "zone": "El Ejido y La Mariscal",
     "address": "Av. Patria y av. 6 de Diciembre",
     "durationMinutes": 30,
     "hours": {
-      "0": { "open": "09:00", "close": "18:00" },
-      "1": { "open": "09:00", "close": "18:00" },
-      "2": { "open": "09:00", "close": "18:00" },
-      "3": { "open": "09:00", "close": "18:00" },
-      "4": { "open": "09:00", "close": "18:00" },
-      "5": { "open": "09:00", "close": "18:00" },
-      "6": { "open": "09:00", "close": "18:00" }
+      "0": {
+        "open": "09:00",
+        "close": "18:00"
+      },
+      "1": {
+        "open": "09:00",
+        "close": "18:00"
+      },
+      "2": {
+        "open": "09:00",
+        "close": "18:00"
+      },
+      "3": {
+        "open": "09:00",
+        "close": "18:00"
+      },
+      "4": {
+        "open": "09:00",
+        "close": "18:00"
+      },
+      "5": {
+        "open": "09:00",
+        "close": "18:00"
+      },
+      "6": {
+        "open": "09:00",
+        "close": "18:00"
+      }
     },
     "admission": 0,
     "note": "Franja sugerida para el paseo al aire libre.",
     "source": {
       "url": "https://visitquito.ec/es/como-moverte-en-quito-metro-buses-taxis-y-apps/",
       "checked": "2026-11-28"
+    },
+    "image": {
+      "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Parque%20El%20Ejido%20Quito%20Ecuador.JPG?width=960",
+      "alt": "Árboles y senderos del parque El Ejido en Quito",
+      "credit": "Quitolabicicleta / Wikimedia Commons",
+      "license": "CC BY-SA 3.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0/",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Parque_El_Ejido_Quito_Ecuador.JPG"
     }
   },
   {
@@ -372,19 +782,48 @@
     "address": "Juan de Dios Morales y Guayaquil",
     "durationMinutes": 45,
     "hours": {
-      "0": { "open": "09:00", "close": "18:00" },
-      "1": { "open": "09:00", "close": "18:00" },
-      "2": { "open": "09:00", "close": "18:00" },
-      "3": { "open": "09:00", "close": "18:00" },
-      "4": { "open": "09:00", "close": "18:00" },
-      "5": { "open": "09:00", "close": "18:00" },
-      "6": { "open": "09:00", "close": "18:00" }
+      "0": {
+        "open": "09:00",
+        "close": "18:00"
+      },
+      "1": {
+        "open": "09:00",
+        "close": "18:00"
+      },
+      "2": {
+        "open": "09:00",
+        "close": "18:00"
+      },
+      "3": {
+        "open": "09:00",
+        "close": "18:00"
+      },
+      "4": {
+        "open": "09:00",
+        "close": "18:00"
+      },
+      "5": {
+        "open": "09:00",
+        "close": "18:00"
+      },
+      "6": {
+        "open": "09:00",
+        "close": "18:00"
+      }
     },
     "admission": 0,
     "note": "Franja sugerida para el paseo al aire libre. Cada local tiene su propio horario.",
     "source": {
       "url": "https://visitquito.ec/es/experiencias-culturales-en-la-ronda/",
       "checked": "2026-11-28"
+    },
+    "image": {
+      "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Calle%20de%20la%20Ronda%2C%20Quito%2C%20Ecuador%2C%202015-07-22%2C%20DD%20215.JPG?width=960",
+      "alt": "Calle patrimonial La Ronda en Quito",
+      "credit": "Diego Delso / Wikimedia Commons",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Calle_de_la_Ronda%2C_Quito%2C_Ecuador%2C_2015-07-22%2C_DD_215.JPG"
     }
   },
   {
@@ -398,19 +837,279 @@
     "address": "García Moreno y Chile",
     "durationMinutes": 30,
     "hours": {
-      "0": { "open": "09:00", "close": "18:00" },
-      "1": { "open": "09:00", "close": "18:00" },
-      "2": { "open": "09:00", "close": "18:00" },
-      "3": { "open": "09:00", "close": "18:00" },
-      "4": { "open": "09:00", "close": "18:00" },
-      "5": { "open": "09:00", "close": "18:00" },
-      "6": { "open": "09:00", "close": "18:00" }
+      "0": {
+        "open": "09:00",
+        "close": "18:00"
+      },
+      "1": {
+        "open": "09:00",
+        "close": "18:00"
+      },
+      "2": {
+        "open": "09:00",
+        "close": "18:00"
+      },
+      "3": {
+        "open": "09:00",
+        "close": "18:00"
+      },
+      "4": {
+        "open": "09:00",
+        "close": "18:00"
+      },
+      "5": {
+        "open": "09:00",
+        "close": "18:00"
+      },
+      "6": {
+        "open": "09:00",
+        "close": "18:00"
+      }
     },
     "admission": 0,
     "note": "Franja sugerida para el paseo al aire libre.",
     "source": {
       "url": "https://pichinchaesturismo.com/en-ec/pichincha/quito/rutas-gastronomicas/ruta-sabores-plaza-grande-am7lk0fem",
       "checked": "2026-11-28"
+    },
+    "image": {
+      "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Plaza%20Grande%20-%20Quito.jpg?width=960",
+      "alt": "Plaza Grande de Quito",
+      "credit": "Ángel M. Felicísimo / Wikimedia Commons",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Plaza_Grande_-_Quito.jpg"
+    }
+  },
+  {
+    "id": "el-panecillo",
+    "title": "El Panecillo y la Virgen de Quito",
+    "categories": [
+      "turismo"
+    ],
+    "summary": "Sube al mirador de la Virgen de Quito para ver el Centro Histórico y el valle.",
+    "zone": "Centro Histórico",
+    "address": "Cerro El Panecillo, Quito",
+    "durationMinutes": 90,
+    "note": "Confirma acceso, horarios y transporte antes de ir.",
+    "image": {
+      "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/e8/El_Panecillo.JPG/960px-El_Panecillo.JPG",
+      "alt": "Monumento de la Virgen de Quito en El Panecillo",
+      "credit": "MartínGonzález 2396 / Wikimedia Commons",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:El_Panecillo.JPG"
+    },
+    "source": {
+      "url": "https://visitquito.ec/es/las-7-maravillas-del-mundo-de-quito-guia-para-tu-proxima-visita/",
+      "checked": "2026-11-28"
+    }
+  },
+  {
+    "id": "basilica-voto-nacional",
+    "title": "Basílica del Voto Nacional",
+    "categories": [
+      "turismo"
+    ],
+    "summary": "Conoce el templo neogótico y sus torres en el borde del Centro Histórico.",
+    "zone": "Centro Histórico",
+    "address": "Venezuela y Carchi",
+    "durationMinutes": 75,
+    "note": "La tarifa y el acceso a las torres pueden variar; confírmalos antes de la visita.",
+    "image": {
+      "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Basilica_de_Voto_Natcional%2C_Quito%2C_Ecuador.jpg?width=960",
+      "alt": "Fachada de la Basílica del Voto Nacional en Quito",
+      "credit": "Rinaldo Wurglitsch / Wikimedia Commons",
+      "license": "CC BY 2.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by/2.0/",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Basilica_de_Voto_Natcional,_Quito,_Ecuador.jpg"
+    },
+    "source": {
+      "url": "https://visitquito.ec/wp-content/uploads/2025/07/MAPA_2023_DIGITAL.pdf",
+      "checked": "2026-11-28"
+    }
+  },
+  {
+    "id": "iglesia-san-francisco",
+    "title": "Plaza e iglesia de San Francisco",
+    "categories": [
+      "turismo"
+    ],
+    "summary": "Visita una de las plazas y conjuntos conventuales más representativos del Centro Histórico.",
+    "zone": "Centro Histórico",
+    "address": "Cuenca 477 y Sucre",
+    "durationMinutes": 75,
+    "note": "Confirma horarios de visita y posibles restricciones para ingresar al templo.",
+    "source": {
+      "url": "https://visitquito.ec/wp-content/uploads/2025/07/MAPA_2023_DIGITAL.pdf",
+      "checked": "2026-11-28"
+    },
+    "image": {
+      "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Iglesia%20de%20San%20Francisco%2C%20Quito%2C%20Ecuador%2C%202015-07-22%2C%20DD%20158.JPG?width=960",
+      "alt": "Interior de la iglesia de San Francisco en Quito",
+      "credit": "Diego Delso / Wikimedia Commons",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Iglesia_de_San_Francisco%2C_Quito%2C_Ecuador%2C_2015-07-22%2C_DD_158.JPG"
+    }
+  },
+  {
+    "id": "iglesia-compania",
+    "title": "Iglesia de la Compañía de Jesús",
+    "categories": [
+      "turismo"
+    ],
+    "summary": "Descubre la arquitectura barroca de uno de los templos históricos de Quito.",
+    "zone": "Centro Histórico",
+    "address": "García Moreno y Sucre",
+    "durationMinutes": 60,
+    "note": "Confirma horarios y tarifas de ingreso directamente con el lugar.",
+    "source": {
+      "url": "https://visitquito.ec/wp-content/uploads/2025/07/MAPA_2023_DIGITAL.pdf",
+      "checked": "2026-11-28"
+    },
+    "image": {
+      "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Iglesia%20de%20la%20Compa%C3%B1%C3%ADa%20de%20Jesus%2C%20Quito.jpg?width=960",
+      "alt": "Interior de la iglesia de la Compañía de Jesús",
+      "credit": "Bernard Gagnon / Wikimedia Commons",
+      "license": "GFDL 1.2 o posterior",
+      "licenseUrl": "https://www.gnu.org/licenses/old-licenses/fdl-1.2.html",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Iglesia_de_la_Compa%C3%B1%C3%ADa_de_Jesus%2C_Quito.jpg"
+    }
+  },
+  {
+    "id": "teleferiqo",
+    "title": "TelefériQo",
+    "categories": [
+      "turismo"
+    ],
+    "summary": "Sube hacia Cruz Loma para contemplar Quito y los paisajes de páramo.",
+    "zone": "Cruz Loma",
+    "address": "Ingreso por el barrio La Comuna, junto a la Av. Occidental",
+    "durationMinutes": 180,
+    "hours": {
+      "0": {
+        "open": "08:00",
+        "close": "19:00",
+        "lastEntry": "17:30"
+      },
+      "1": {
+        "open": "10:00",
+        "close": "18:00",
+        "lastEntry": "17:00"
+      },
+      "2": {
+        "open": "10:00",
+        "close": "18:00",
+        "lastEntry": "17:00"
+      },
+      "3": {
+        "open": "10:00",
+        "close": "18:00",
+        "lastEntry": "17:00"
+      },
+      "4": {
+        "open": "10:00",
+        "close": "18:00",
+        "lastEntry": "17:00"
+      },
+      "5": {
+        "open": "08:00",
+        "close": "18:00",
+        "lastEntry": "17:00"
+      },
+      "6": {
+        "open": "08:00",
+        "close": "19:00",
+        "lastEntry": "17:30"
+      }
+    },
+    "note": "El precio varía por edad y tarifa promocional. Confirma el valor y la operación antes de ir.",
+    "source": {
+      "url": "https://teleferico.com.ec/horarios-y-tarifas/",
+      "checked": "2026-11-28"
+    },
+    "image": {
+      "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Telef%C3%A9riQo.jpg?width=960",
+      "alt": "Vista desde Cruz Loma, estación superior del TelefériQo",
+      "credit": "Eman Jaradat / Wikimedia Commons",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Telef%C3%A9riQo.jpg"
+    }
+  },
+  {
+    "id": "mitad-del-mundo",
+    "title": "Ciudad Mitad del Mundo",
+    "categories": [
+      "turismo"
+    ],
+    "summary": "Recorre el monumento y los espacios culturales dedicados a la línea ecuatorial.",
+    "zone": "San Antonio de Pichincha",
+    "address": "Av. Manuel Córdova Galarza, San Antonio de Pichincha",
+    "durationMinutes": 180,
+    "note": "Queda al norte del área urbana; confirma horarios, transporte y entrada antes de salir.",
+    "source": {
+      "url": "https://visitquito.ec/es/itinerario-de-7-dias-en-quito-descubrela-mitad-del-mundo-paso-a-paso/",
+      "checked": "2026-11-28"
+    },
+    "image": {
+      "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Mitad%20del%20mundo.JPG?width=960",
+      "alt": "Monumento de la Ciudad Mitad del Mundo",
+      "credit": "Fotógrafo no identificado; autor liberó la obra al dominio público / Wikimedia Commons",
+      "license": "Dominio público",
+      "licenseUrl": "https://creativecommons.org/publicdomain/mark/1.0/",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Mitad_del_mundo.JPG"
+    }
+  },
+  {
+    "id": "libreria-cosmonauta",
+    "title": "Librería Cosmonauta",
+    "categories": [
+      "librerias"
+    ],
+    "summary": "Librería de narrativa y poesía en la Casa Benjamín Carrión Bellavista.",
+    "zone": "Bellavista",
+    "address": "Giacomo Rocca N33-32 y Bosmediano",
+    "durationMinutes": 45,
+    "note": "Horario publicado: martes a sábado, 11:00–18:00. Confírmalo antes de ir.",
+    "source": {
+      "url": "https://www.quitoinforma.gob.ec/2024/02/01/la-lectura-se-vive-en-la-casa-carrion-bellavista/",
+      "checked": "2026-11-28"
+    },
+    "image": {
+      "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Libros%20ordenados.jpg?width=960",
+      "alt": "Libros ordenados en estantes de una librería",
+      "caption": "Imagen referencial; no corresponde a esta librería.",
+      "credit": "Nayywen / Wikimedia Commons",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Libros_ordenados.jpg"
+    }
+  },
+  {
+    "id": "libreria-espanola-ejido",
+    "title": "Librería Española · El Ejido",
+    "categories": [
+      "librerias"
+    ],
+    "summary": "Visita la tienda matriz de una librería quiteña con una larga trayectoria.",
+    "zone": "El Ejido y La Mariscal",
+    "address": "Av. 10 de Agosto N17-267 y Asunción",
+    "durationMinutes": 45,
+    "note": "Consulta horarios vigentes directamente con la librería.",
+    "source": {
+      "url": "https://www.libreriaespanola.com/locales-libreria-espanola/",
+      "checked": "2026-11-28"
+    },
+    "image": {
+      "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Libros%20ordenados.jpg?width=960",
+      "alt": "Libros ordenados en estantes de una librería",
+      "caption": "Imagen referencial; no corresponde a esta librería.",
+      "credit": "Nayywen / Wikimedia Commons",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Libros_ordenados.jpg"
     }
   }
 ]
