@@ -37,7 +37,15 @@ GitHub puede desactivar tareas programadas en repositorios públicos tras 60 dí
 
 1. Agrega o actualiza una ficha en `src/content/events.json`. Usa un identificador estable y registra cada fecha con sus horarios publicados.
 2. Añade el enlace de la fuente y el día de verificación. Deja ausente el aforo si la fuente no publica la capacidad. Conserva el estado del evento si se cancela o aplaza.
-3. Usa `priceAmount` solo para un precio publicado en USD por persona. Los planes se generan desde los eventos vigentes con horario conocido. Los precios pendientes se excluyen de los filtros con tope de presupuesto.
+3. Usa `priceAmount` para un precio publicado en USD por persona. Si dos fichas son funciones del mismo espectáculo, puedes indicar el mismo `productionId` en ambas. El generador también agrupa títulos y sedes equivalentes dentro del día.
 4. Ejecuta las pruebas y recompila para publicar una edición nueva. Los eventos concluidos siguen disponibles en el filtro **Pasados**.
 
 Las ilustraciones son de categoría. Las reservas y las entradas se consultan con los organizadores.
+
+## Lugares de Quito
+
+El catálogo de **Explorar** se edita en `src/content/places.json`. Cada ficha tiene una fuente y fecha de revisión. En `hours`, los días van de 0 (domingo) a 6 (sábado). En `exceptions`, una fecha puede sustituir el horario habitual o cerrarse con `null`. Deja sin horario las fichas pendientes de verificación.
+
+`npm run scrape:places` compara los horarios semanales de los cinco espacios de la Fundación Museos de la Ciudad y muestra propuestas en el registro del flujo semanal. Aplica los cambios revisados en el catálogo. Los comunicados de feriado y las actividades fechadas de museos se revisan al editar las fichas.
+
+La portada y **Planes** combinan horarios de agenda con visitas cercanas y proponen itinerarios de lugares para los próximos 14 días desde cada compilación. Las fichas con horario confirmado pueden aparecer en los planes. Las entradas pendientes se muestran con «Sin límite» y el presupuesto del grupo admite un estimado de consumo y transporte.

@@ -1,4 +1,4 @@
-const hosts = new Set(['visitquito.ec', 'ecuadorchequea.com', 'teatrosucre.com', 'www.teatrosucre.com', 'www.casadelamusica.ec', 'casadelamusica.ec']);
+const hosts = new Set(['visitquito.ec', 'ecuadorchequea.com', 'teatrosucre.com', 'www.teatrosucre.com', 'www.casadelamusica.ec', 'casadelamusica.ec', 'fundacionmuseosquito.gob.ec']);
 const agent = 'QuitoVive/1.0 (+https://github.com/Vonchox/QuitoVive)';
 
 export function robotsAllows(text, url) {

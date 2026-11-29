@@ -13,6 +13,9 @@ export const eventSchema = z.object({
     source: publicUrl,
   }).optional(),
   venue: z.string().min(1).max(250),
+  productionId: z.string().min(1).optional(),
+  zone: z.string().min(1).optional(),
+  durationMinutes: z.number().int().positive().optional(),
   organizer: z.string().min(1),
   sessions: z.array(z.object({
     date: z.iso.date(),

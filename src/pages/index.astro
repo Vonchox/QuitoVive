@@ -3,12 +3,12 @@ import { sitePath } from '../lib/paths';
 import Shell from '../layouts/Shell.astro';
 import EventCard from '../components/EventCard.astro';
 import PlanCard from '../components/PlanCard.astro';
-import { eventList } from '../lib/catalog';
+import { eventList, placeList } from '../lib/catalog';
 import { makePlans } from '../lib/plans.mjs';
-import { todayInQuito, matchesDate } from '../lib/dates.mjs';
-const events = await eventList();
-const plans = makePlans(events);
+import { todayInQuito, timeInQuito, matchesDate } from '../lib/dates.mjs';
+const [events, places] = await Promise.all([eventList(), placeList()]);
 const today = todayInQuito();
+const plans = makePlans(events, today, timeInQuito(), places);
 const upcoming = events.filter(event => event.data.status === 'scheduled' && matchesDate(event.data.sessions.map(session => session.date), 'upcoming', today));
 const featured = [...upcoming.filter(event => event.data.featured), ...upcoming.filter(event => !event.data.featured)];
 ---
@@ -18,7 +18,7 @@ const featured = [...upcoming.filter(event => event.data.featured), ...upcoming.
       <div class="hero-copy">
         <span class="eyebrow"><span class="live-dot"></span> LA AGENDA CULTURAL DE QUITO</span>
         <h1 id="hero-title">¿Qué hay<br />en <em>Quito?</em></h1>
-        <p>Conciertos, exposiciones, cine y teatro. Encuentra tu próximo plan y sal a descubrir la ciudad.</p>
+        <p>Conciertos, teatro, museos y cafés con libros. Encuentra tu próximo plan y sal a descubrir la ciudad.</p>
         <div class="actions">
           <a class="button" href={sitePath('agenda/')}>Explorar agenda <span aria-hidden="true">↗</span></a>
           <a class="button secondary" href={sitePath('planes/')}>Armar un plan <span aria-hidden="true">♡</span></a>
@@ -53,7 +53,7 @@ const featured = [...upcoming.filter(event => event.data.featured), ...upcoming.
     <div class="wrap section">
       <div class="section-head"><div><p class="eyebrow">02 / SALIR JUNTOS</p><h2>¿Y si armamos un plan?</h2></div><a class="text-link" href={sitePath('planes/')}>Planes y presupuestos <span aria-hidden="true">↗</span></a></div>
       <div class="plan-grid" data-home-plans>{plans.map((plan, index) => <PlanCard plan={plan} hidden={index > 2} />)}</div>
-      {!plans.length && <p>La próxima selección llega con nuevas fechas de la agenda.</p>}
+      {!plans.length && <p>Mientras tanto, puedes <a href={sitePath('explorar/')}>explorar lugares en Quito</a>.</p>}
     </div>
   </section>
 </Shell>
@@ -78,7 +78,6 @@ const featured = [...upcoming.filter(event => event.data.featured), ...upcoming.
       card.hidden = !next || planCount >= 3;
       if (card.hidden || !next) return;
       planCount++;
-      card.querySelector('[data-plan-time]')!.textContent = next;
     });
   });
 </script>

@@ -17,7 +17,8 @@ const events = await eventList();
       <span>{scrape.status === 'ok' ? 'Fuente consultada correctamente' : scrape.status === 'partial' ? 'Algunas fuentes no respondieron' : 'Mostramos el último catálogo disponible'}</span>
     </div>
     <h2>Planes y presupuestos</h2>
-    <p>Los planes proponen un encuentro antes del evento y una pausa al salir. Se calculan con fechas de la agenda y el precio publicado por persona. Puedes añadir tu propio extra para comida y transporte. Si falta el precio, el plan indica que está por confirmar.</p>
+    <p>Los planes combinan funciones de la agenda con visitas que caben en el horario del lugar. Los traslados se estiman por zona y cada espectáculo ocupa una sola parada. Puedes añadir tu propio extra para comida y transporte. Si falta el precio de una entrada, el plan indica que está por confirmar.</p>
+    <p>Las fichas de Explorar indican la fecha de revisión y enlazan a su fuente. Un lugar con horario pendiente aparece en el catálogo y se incorpora a los planes cuando dispone de un horario.</p>
     <p>Para cambios de última hora, reservas, condiciones de ingreso y disponibilidad, consulta el enlace de la ficha. El aforo se publica cuando la fuente especifica la capacidad del evento.</p>
     <h2>Agendas consultadas</h2>
     <ul>{scrape.sources?.map(source => <li><a href={source.url}>{source.name} ↗</a> · {source.status === 'ok' ? 'Consulta correcta' : source.status === 'partial' ? 'Consulta parcial' : 'Conservamos los datos anteriores'}</li>)}</ul>

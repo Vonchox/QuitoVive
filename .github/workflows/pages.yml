@@ -47,6 +47,10 @@ jobs:
       - name: Mantener el catálogo anterior si falla la fuente
         if: steps.scrape.outcome == 'failure'
         run: echo "::warning::La fuente falló. Se publica el último catálogo válido. Consulta Fuentes para ver la fecha de actualización."
+      - name: Revisar horarios de museos
+        if: github.event_name != 'push'
+        continue-on-error: true
+        run: npm run scrape:places
       - run: npm run build
       - name: Guardar catálogo validado
         if: github.event_name != 'push'

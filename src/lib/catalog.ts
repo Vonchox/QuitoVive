@@ -12,3 +12,7 @@ export async function eventList() {
   return (await getCollection('events')).sort((a, b) =>
     orderedSessions(a)[0].date.localeCompare(orderedSessions(b)[0].date));
 }
+
+export async function placeList() {
+  return (await getCollection('places')).sort((a, b) => a.data.title.localeCompare(b.data.title, 'es'));
+}

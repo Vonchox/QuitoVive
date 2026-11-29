@@ -1,16 +1,18 @@
 ---
 import Shell from '../../layouts/Shell.astro';
 import PlanCard from '../../components/PlanCard.astro';
-import { eventList } from '../../lib/catalog';
+import { eventList, placeList } from '../../lib/catalog';
 import { makePlans } from '../../lib/plans.mjs';
-const plans = makePlans(await eventList());
+import { todayInQuito, timeInQuito } from '../../lib/dates.mjs';
+const [events, places] = await Promise.all([eventList(), placeList()]);
+const plans = makePlans(events, todayInQuito(), timeInQuito(), places);
 ---
 <Shell title="Planes chill en Quito · Arma tu día | QuitoVive" active="planes" description="Planes para una cita o una salida tranquila en Quito. Elige eventos por fecha y adapta el presupuesto a tu grupo.">
   <section class="page-head plans-head">
     <div class="wrap">
       <p class="eyebrow">02 / UN DÍA, A SU RITMO</p>
       <h1>Menos «¿qué hacemos?».<br /><em>Más salir juntos.</em></h1>
-      <p>QuitoVive combina los eventos disponibles en ideas para pasar el día: una actividad por la mañana, otra por la tarde o una salida de noche. Restaurantes y cafeterías aparecen como complementos.</p>
+      <p>Combina una función con un museo, un café o un paseo. También hay itinerarios para los días sin eventos.</p>
       <div class="plan-stamps" aria-hidden="true"><span>✳ CULTURA</span><span>♡ BUENA COMPAÑÍA</span><span>↗ OTRO AIRE</span></div>
     </div>
   </section>
@@ -22,12 +24,11 @@ const plans = makePlans(await eventList());
       <label>Fecha<input type="date" name="dia" /></label>
       <button type="reset" class="clear">Limpiar filtros</button>
     </form>
-    <p class="budget-help">El total suma las entradas y el extra que tú elijas para comida o transporte. Los planes de precio pendiente aparecen al elegir «Sin límite».</p>
+    <p class="budget-help">El total suma las entradas y el extra que indiques para comida o transporte. Para ver planes con cafetería al aplicar un tope, añade un estimado de consumo. Los planes con entradas de precio pendiente aparecen con «Sin límite».</p>
     <noscript><p>Activa JavaScript para calcular el presupuesto de tu grupo. Se muestran las entradas para dos personas.</p></noscript>
     <div class="results-head"><h2>Planes sugeridos para ti</h2><p id="plan-count" aria-live="polite"></p></div>
-    <p id="plan-empty" class="empty" hidden>Por ahora no hay planes para esa fecha o presupuesto. Prueba con otra combinación.</p>
+    <p id="plan-empty" class="empty" hidden={plans.length > 0}>Por ahora no hay planes para esa fecha o presupuesto. Prueba con otra combinación.</p>
     <div class="plan-grid">{plans.map(plan => <PlanCard plan={plan} />)}</div>
-    {!plans.length && <p class="empty">Estamos esperando nuevas fechas publicadas para armar la próxima selección.</p>}
   </section>
 </Shell>
 <script>
@@ -52,7 +53,7 @@ const plans = makePlans(await eventList());
         const cost = card.dataset.cost === '' ? undefined : Number(card.dataset.cost);
         card.hidden = !next
           || (!!date.value && date.value !== card.dataset.date)
-          || (budget.value !== 'all' && !planFits(cost, extras, Number(people.value), Number(budget.value)));
+          || (budget.value !== 'all' && !planFits(cost, extras, Number(people.value), Number(budget.value), card.dataset.consumption === 'true'));
         if (!card.hidden) count++;
         card.querySelector('[data-plan-total]')!.textContent = cost === undefined ? 'Consultar entrada'
           : `USD ${((cost + extras) * Number(people.value)).toFixed(2)} para ${people.value}`;

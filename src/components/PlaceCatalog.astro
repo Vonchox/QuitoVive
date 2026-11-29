@@ -1,0 +1,49 @@
+---
+import Shell from '../layouts/Shell.astro';
+import EventVisual from './EventVisual.astro';
+import { placeList } from '../lib/catalog';
+import { mapLink, placeCategories, placeVisual, weeklyHours } from '../lib/places.mjs';
+import { formatDate } from '../lib/dates.mjs';
+import { sitePath } from '../lib/paths';
+
+const { category } = Astro.props;
+const title = category ? placeCategories[category] : 'Explora Quito';
+const places = (await placeList()).filter(place => !category || place.data.categories.includes(category));
+---
+<Shell title={title + ' | QuitoVive'} active="explorar" description="Museos, cafés, librerías, bibliotecas y paseos en Quito, con horarios, ubicación y fuentes.">
+  <section class="page-head"><div class="wrap">
+    <h1>{title}<span>.</span></h1>
+    <p>Museos, libros, café y paseos para descubrir la ciudad a tu ritmo.</p>
+  </div></section>
+  <section class="wrap section place-section" aria-label="Catálogo de lugares">
+    <nav class="place-filters" aria-label="Categorías de lugares">
+      <a href={sitePath('explorar/')} aria-current={!category ? 'page' : undefined}>Todos</a>
+      {Object.entries(placeCategories).map(([id, name]) =>
+        <a href={sitePath('explorar/' + id + '/')} aria-current={id === category ? 'page' : undefined}>{name}</a>)}
+    </nav>
+    <div class="cards">
+      {places.map(({ id, data }) => {
+        const hours = weeklyHours(data);
+        return <article class="event-card place-card" id={id}>
+          <EventVisual info={placeVisual(data)} />
+          <div class="card-body">
+            <p class="eyebrow">{data.categories.map(id => placeCategories[id]).join(' · ')} · {data.zone}</p>
+            <h2>{data.title}</h2>
+            <p>{data.summary}</p>
+            <dl>
+              <dt>Dirección</dt><dd>{data.address}</dd>
+              <dt>Horario</dt><dd>{hours.length ? hours.map(row => <span>{row}</span>) : 'Por confirmar'}</dd>
+              <dt>Costo</dt><dd>{data.consumption ? 'Según consumo' : data.admission === undefined ? 'Consultar entrada' : data.admission === 0 ? 'Sin costo de ingreso' : `USD ${data.admission.toFixed(2)} por persona`}</dd>
+            </dl>
+            {data.note && <p>{data.note}</p>}
+            <div class="place-links">
+              <a class="text-link" href={mapLink(data.title + ', ' + data.address)} target="_blank" rel="noopener noreferrer">Cómo llegar ↗</a>
+              <a class="text-link" href={data.source.url} target="_blank" rel="noopener noreferrer">Ver fuente ↗</a>
+            </div>
+            <small>Revisado el {formatDate(data.source.checked)}</small>
+          </div>
+        </article>;
+      })}
+    </div>
+  </section>
+</Shell>

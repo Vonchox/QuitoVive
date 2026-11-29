@@ -1526,5 +1526,22 @@
     "status": "scheduled",
     "featured": false,
     "imported": "teatrosucre"
+  },
+  {
+    "id": "fmc-mic-cuidar-la-vida-2026",
+    "title": "Cuidar la vida, habitar el encuentro",
+    "category": "Arte",
+    "summary": "Participa en la apertura de la exposición y recorre los murales con las comunidades que los crearon.",
+    "venue": "Museo Interactivo de Ciencia",
+    "organizer": "Fundación Museos de la Ciudad",
+    "sessions": [{ "date": "2026-12-05", "times": ["11:00"] }],
+    "access": "free",
+    "priceAmount": 0,
+    "website": "https://fundacionmuseosquito.gob.ec/el-mic-celebra-a-quito-tres-dias-para-descubrir-jugar-y-vivir-las-tradiciones-de-la-capital/",
+    "source": {
+      "name": "Fundación Museos de la Ciudad",
+      "url": "https://fundacionmuseosquito.gob.ec/el-mic-celebra-a-quito-tres-dias-para-descubrir-jugar-y-vivir-las-tradiciones-de-la-capital/",
+      "checked": "2026-11-28"
+    }
   }
 ]

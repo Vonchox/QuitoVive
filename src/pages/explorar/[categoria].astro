@@ -1,0 +1,11 @@
+---
+import PlaceCatalog from '../../components/PlaceCatalog.astro';
+import { placeCategories } from '../../lib/places.mjs';
+
+export function getStaticPaths() {
+  return Object.keys(placeCategories).map(category => ({ params: { categoria: category }, props: { category } }));
+}
+
+const { category } = Astro.props;
+---
+<PlaceCatalog category={category} />

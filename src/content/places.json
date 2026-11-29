@@ -1,0 +1,416 @@
+[
+  {
+    "id": "museo-de-la-ciudad",
+    "title": "Museo de la Ciudad",
+    "categories": [
+      "museos"
+    ],
+    "summary": "Recorre la historia de Quito en el antiguo Hospital San Juan de Dios.",
+    "zone": "Centro Histórico",
+    "address": "García Moreno y Rocafuerte",
+    "durationMinutes": 75,
+    "hours": {
+      "0": { "open": "09:00", "close": "17:30", "lastEntry": "16:30" },
+      "2": { "open": "08:30", "close": "16:30", "lastEntry": "16:00" },
+      "3": { "open": "08:30", "close": "16:30", "lastEntry": "16:00" },
+      "4": { "open": "08:30", "close": "16:30", "lastEntry": "16:00" },
+      "5": { "open": "08:30", "close": "16:30", "lastEntry": "16:00" },
+      "6": { "open": "09:30", "close": "19:00", "lastEntry": "18:00" }
+    },
+    "source": {
+      "url": "https://fundacionmuseosquito.gob.ec/museo-de-la-ciudad/",
+      "checked": "2026-11-28"
+    }
+  },
+  {
+    "id": "museo-del-carmen-alto",
+    "title": "Museo del Carmen Alto",
+    "categories": [
+      "museos"
+    ],
+    "summary": "Conoce el arte y la vida conventual en las salas de un antiguo monasterio.",
+    "zone": "Centro Histórico",
+    "address": "García Moreno y Rocafuerte",
+    "durationMinutes": 60,
+    "hours": {
+      "0": { "open": "09:30", "close": "17:30", "lastEntry": "17:00" },
+      "2": { "open": "09:30", "close": "17:30", "lastEntry": "17:00" },
+      "3": { "open": "09:30", "close": "17:30", "lastEntry": "17:00" },
+      "4": { "open": "09:30", "close": "17:30", "lastEntry": "17:00" },
+      "5": { "open": "09:30", "close": "19:00", "lastEntry": "18:30" },
+      "6": { "open": "11:00", "close": "19:00", "lastEntry": "18:30" }
+    },
+    "source": {
+      "url": "https://fundacionmuseosquito.gob.ec/museo-del-carmen-alto/",
+      "checked": "2026-11-28"
+    }
+  },
+  {
+    "id": "museo-interactivo-de-ciencia",
+    "title": "Museo Interactivo de Ciencia",
+    "categories": [
+      "museos"
+    ],
+    "summary": "Explora la ciencia mediante exhibiciones interactivas en Chimbacalle.",
+    "zone": "Chimbacalle",
+    "address": "Tababela Oe1-60 y Sincholagua",
+    "durationMinutes": 90,
+    "admission": 4,
+    "note": "Tarifa general de adulto. El museo publica descuentos y horarios especiales.",
+    "exceptions": {
+      "2026-12-05": { "open": "09:00", "close": "17:00", "lastEntry": "16:00", "admission": 0 },
+      "2026-12-06": { "open": "09:00", "close": "17:00", "lastEntry": "16:00", "admission": 1 },
+      "2026-12-07": { "open": "09:00", "close": "17:00", "lastEntry": "16:00" }
+    },
+    "hours": {
+      "0": { "open": "09:00", "close": "17:00", "lastEntry": "16:00" },
+      "3": { "open": "08:00", "close": "16:00", "lastEntry": "15:00" },
+      "4": { "open": "08:00", "close": "16:00", "lastEntry": "15:00" },
+      "5": { "open": "08:00", "close": "16:00", "lastEntry": "15:00" },
+      "6": { "open": "09:00", "close": "17:00", "lastEntry": "16:00" }
+    },
+    "source": {
+      "url": "https://fundacionmuseosquito.gob.ec/museo-interactivo-de-ciencia/",
+      "checked": "2026-11-28"
+    }
+  },
+  {
+    "id": "yaku",
+    "title": "Yaku Parque Museo del Agua",
+    "categories": [
+      "museos",
+      "turismo"
+    ],
+    "summary": "Descubre cómo el agua conecta la ciudad, sus barrios y los ecosistemas.",
+    "zone": "Centro Histórico",
+    "address": "Barrio El Placer, Oe11-271",
+    "durationMinutes": 90,
+    "hours": {
+      "0": { "open": "09:00", "close": "17:30", "lastEntry": "16:30" },
+      "2": { "open": "08:00", "close": "16:30", "lastEntry": "15:30" },
+      "3": { "open": "08:00", "close": "16:30", "lastEntry": "15:30" },
+      "4": { "open": "08:00", "close": "16:30", "lastEntry": "15:30" },
+      "5": { "open": "08:00", "close": "16:30", "lastEntry": "15:30" },
+      "6": { "open": "09:00", "close": "17:30", "lastEntry": "16:30" }
+    },
+    "source": {
+      "url": "https://fundacionmuseosquito.gob.ec/yaku-parque-museo-del-agua/",
+      "checked": "2026-11-28"
+    }
+  },
+  {
+    "id": "centro-de-arte-contemporaneo",
+    "title": "Centro de Arte Contemporáneo",
+    "categories": [
+      "museos"
+    ],
+    "summary": "Recorre exposiciones de arte contemporáneo en el antiguo Hospital Militar.",
+    "zone": "Centro Histórico",
+    "address": "Montevideo y Luis Dávila",
+    "durationMinutes": 75,
+    "hours": {
+      "0": { "open": "10:00", "close": "17:30", "lastEntry": "16:45" },
+      "3": { "open": "10:00", "close": "17:30", "lastEntry": "16:45" },
+      "4": { "open": "10:00", "close": "17:30", "lastEntry": "16:45" },
+      "5": { "open": "10:00", "close": "17:30", "lastEntry": "16:45" },
+      "6": { "open": "10:00", "close": "17:30", "lastEntry": "16:45" }
+    },
+    "source": {
+      "url": "https://fundacionmuseosquito.gob.ec/centro-de-arte-contemporaneo/",
+      "checked": "2026-11-28"
+    }
+  },
+  {
+    "id": "casa-del-alabado",
+    "title": "Museo Casa del Alabado",
+    "categories": [
+      "museos"
+    ],
+    "summary": "Explora el arte precolombino en una casa patrimonial cerca de San Francisco.",
+    "zone": "Centro Histórico",
+    "address": "Cuenca N1-41, entre Bolívar y Rocafuerte",
+    "durationMinutes": 75,
+    "hours": {
+      "0": { "open": "09:00", "close": "17:00" },
+      "3": { "open": "09:00", "close": "17:00" },
+      "4": { "open": "09:00", "close": "17:00" },
+      "5": { "open": "09:00", "close": "17:00" },
+      "6": { "open": "09:00", "close": "17:00" }
+    },
+    "admission": 10,
+    "note": "Tarifa general de adulto. Lunes y martes con reserva. Consulta descuentos y jornadas gratuitas.",
+    "source": {
+      "url": "https://alabado.org/planifica-tu-visita/",
+      "checked": "2026-11-28"
+    }
+  },
+  {
+    "id": "cafe-plaza-grande",
+    "title": "Café Plaza Grande",
+    "categories": [
+      "cafeterias"
+    ],
+    "summary": "Haz una pausa para un café o un postre frente a la Plaza de la Independencia.",
+    "zone": "Centro Histórico",
+    "address": "García Moreno N5-16 y Chile",
+    "durationMinutes": 45,
+    "hours": {
+      "0": { "open": "07:00", "close": "22:00" },
+      "1": { "open": "07:00", "close": "22:00" },
+      "2": { "open": "07:00", "close": "22:00" },
+      "3": { "open": "07:00", "close": "22:00" },
+      "4": { "open": "07:00", "close": "22:00" },
+      "5": { "open": "07:00", "close": "22:00" },
+      "6": { "open": "07:00", "close": "22:00" }
+    },
+    "admission": 0,
+    "consumption": true,
+    "source": {
+      "url": "https://www.plazagrandequito.com/cafe-plaza-grande",
+      "checked": "2026-11-28"
+    }
+  },
+  {
+    "id": "cafe-omi",
+    "title": "Café Omi",
+    "categories": [
+      "cafeterias"
+    ],
+    "summary": "Cafetería tradicional de la avenida Amazonas.",
+    "zone": "La Pradera",
+    "address": "Amazonas N31-219 y Mariana de Jesús",
+    "durationMinutes": 45,
+    "admission": 0,
+    "consumption": true,
+    "source": {
+      "url": "https://maps.app.goo.gl/QvmsqeykSS3MXeFu6",
+      "checked": "2026-11-28"
+    }
+  },
+  {
+    "id": "rayuela",
+    "title": "Librería Rayuela",
+    "categories": [
+      "librerias",
+      "cafeterias"
+    ],
+    "summary": "Librería independiente con un espacio de lectura y café.",
+    "zone": "La Floresta",
+    "address": "Av. La Coruña N32-88 y Jacinto Bejarano",
+    "durationMinutes": 45,
+    "admission": 0,
+    "consumption": true,
+    "source": {
+      "url": "https://rayuela.ec/contactos",
+      "checked": "2026-11-28"
+    }
+  },
+  {
+    "id": "libreria-luz",
+    "title": "Librería Luz",
+    "categories": [
+      "librerias"
+    ],
+    "summary": "Busca libros nuevos y usados en esta librería del Centro Histórico.",
+    "zone": "Centro Histórico",
+    "address": "Venezuela N7-63 y Manabí",
+    "durationMinutes": 30,
+    "admission": 0,
+    "note": "Confirma el horario directamente con la librería.",
+    "source": {
+      "url": "https://www.quitoinforma.gob.ec/2021/09/02/libreria-luz-sigue-alumbrando-en-el-centro-historico/",
+      "checked": "2026-11-28"
+    }
+  },
+  {
+    "id": "biblioteca-federico-gonzalez-suarez",
+    "title": "Biblioteca Federico González Suárez",
+    "categories": [
+      "bibliotecas"
+    ],
+    "summary": "Consulta la colección municipal y dedica un rato a la lectura en el Centro Cultural Metropolitano.",
+    "zone": "Centro Histórico",
+    "address": "García Moreno y Eugenio Espejo",
+    "durationMinutes": 45,
+    "hours": {
+      "1": { "open": "08:00", "close": "16:30" },
+      "2": { "open": "08:00", "close": "16:30" },
+      "3": { "open": "08:00", "close": "16:30" },
+      "4": { "open": "08:00", "close": "16:30" },
+      "5": { "open": "08:00", "close": "16:30" }
+    },
+    "admission": 0,
+    "source": {
+      "url": "https://quitoinforma.quito.gob.ec/2025/02/18/asi-se-obtiene-el-carnet-de-las-bibliotecas-municipales/",
+      "checked": "2026-11-28"
+    }
+  },
+  {
+    "id": "biblioteca-san-marcos",
+    "title": "Biblioteca San Marcos",
+    "categories": [
+      "bibliotecas"
+    ],
+    "summary": "Visita la biblioteca municipal del barrio San Marcos para leer o consultar libros.",
+    "zone": "Centro Histórico",
+    "address": "Javier Gutiérrez N395 y Junín",
+    "durationMinutes": 45,
+    "hours": {
+      "1": { "open": "08:00", "close": "16:30" },
+      "2": { "open": "08:00", "close": "16:30" },
+      "3": { "open": "08:00", "close": "16:30" },
+      "4": { "open": "08:00", "close": "16:30" },
+      "5": { "open": "08:00", "close": "16:30" }
+    },
+    "admission": 0,
+    "source": {
+      "url": "https://quitoinforma.quito.gob.ec/2025/02/18/asi-se-obtiene-el-carnet-de-las-bibliotecas-municipales/",
+      "checked": "2026-11-28"
+    }
+  },
+  {
+    "id": "biblioteca-el-ejido",
+    "title": "Biblioteca El Ejido",
+    "categories": [
+      "bibliotecas"
+    ],
+    "summary": "Haz una pausa para leer en la biblioteca municipal del parque El Ejido.",
+    "zone": "El Ejido y La Mariscal",
+    "address": "Parque El Ejido, av. 6 de Diciembre y Patria",
+    "durationMinutes": 45,
+    "hours": {
+      "1": { "open": "08:00", "close": "16:30" },
+      "2": { "open": "08:00", "close": "16:30" },
+      "3": { "open": "08:00", "close": "16:30" },
+      "4": { "open": "08:00", "close": "16:30" },
+      "5": { "open": "08:00", "close": "16:30" }
+    },
+    "admission": 0,
+    "source": {
+      "url": "https://quitoinforma.quito.gob.ec/2025/02/18/asi-se-obtiene-el-carnet-de-las-bibliotecas-municipales/",
+      "checked": "2026-11-28"
+    }
+  },
+  {
+    "id": "tres-gatos",
+    "title": "Tres Gatos Cafetería Librería",
+    "categories": ["cafeterias", "librerias"],
+    "summary": "Escoge un libro y haz una pausa para el café en esta casa de La Mariscal.",
+    "zone": "El Ejido y La Mariscal",
+    "address": "José Tamayo N23-59 y Veintimilla",
+    "durationMinutes": 45,
+    "hours": {
+      "0": { "open": "15:00", "close": "19:30" },
+      "1": { "open": "09:30", "close": "22:00" },
+      "2": { "open": "09:30", "close": "22:00" },
+      "3": { "open": "09:30", "close": "22:00" },
+      "4": { "open": "09:30", "close": "22:00" },
+      "5": { "open": "09:30", "close": "22:00" },
+      "6": { "open": "09:30", "close": "22:00" }
+    },
+    "admission": 0,
+    "consumption": true,
+    "source": {
+      "url": "https://www.findglocal.com/EC/Quito/1672352272842260/Tres-Gatos-Cafeter%C3%ADa-Librer%C3%ADa",
+      "checked": "2026-11-28"
+    }
+  },
+  {
+    "id": "museo-nacional-del-ecuador",
+    "title": "Museo Nacional del Ecuador",
+    "categories": ["museos"],
+    "summary": "Recorre colecciones de arqueología y arte ecuatoriano en la Casa de la Cultura.",
+    "zone": "El Ejido y La Mariscal",
+    "address": "Av. Patria y av. 6 de Diciembre",
+    "durationMinutes": 75,
+    "hours": {
+      "0": { "open": "10:00", "close": "16:00" },
+      "2": { "open": "10:00", "close": "17:00" },
+      "3": { "open": "10:00", "close": "17:00" },
+      "4": { "open": "10:00", "close": "17:00" },
+      "5": { "open": "10:00", "close": "17:00" },
+      "6": { "open": "10:00", "close": "17:00" }
+    },
+    "admission": 0,
+    "source": {
+      "url": "https://museosquito.gob.ec/espacios/museo-nacional-del-ecuador/",
+      "checked": "2026-11-28"
+    }
+  },
+  {
+    "id": "parque-el-ejido",
+    "title": "Parque El Ejido",
+    "categories": ["turismo"],
+    "summary": "Pasea entre los árboles del parque junto a la Casa de la Cultura.",
+    "zone": "El Ejido y La Mariscal",
+    "address": "Av. Patria y av. 6 de Diciembre",
+    "durationMinutes": 30,
+    "hours": {
+      "0": { "open": "09:00", "close": "18:00" },
+      "1": { "open": "09:00", "close": "18:00" },
+      "2": { "open": "09:00", "close": "18:00" },
+      "3": { "open": "09:00", "close": "18:00" },
+      "4": { "open": "09:00", "close": "18:00" },
+      "5": { "open": "09:00", "close": "18:00" },
+      "6": { "open": "09:00", "close": "18:00" }
+    },
+    "admission": 0,
+    "note": "Franja sugerida para el paseo al aire libre.",
+    "source": {
+      "url": "https://visitquito.ec/es/como-moverte-en-quito-metro-buses-taxis-y-apps/",
+      "checked": "2026-11-28"
+    }
+  },
+  {
+    "id": "la-ronda",
+    "title": "Paseo por La Ronda",
+    "categories": [
+      "turismo"
+    ],
+    "summary": "Recorre a pie la calle Juan de Dios Morales y descubre sus casas y talleres.",
+    "zone": "Centro Histórico",
+    "address": "Juan de Dios Morales y Guayaquil",
+    "durationMinutes": 45,
+    "hours": {
+      "0": { "open": "09:00", "close": "18:00" },
+      "1": { "open": "09:00", "close": "18:00" },
+      "2": { "open": "09:00", "close": "18:00" },
+      "3": { "open": "09:00", "close": "18:00" },
+      "4": { "open": "09:00", "close": "18:00" },
+      "5": { "open": "09:00", "close": "18:00" },
+      "6": { "open": "09:00", "close": "18:00" }
+    },
+    "admission": 0,
+    "note": "Franja sugerida para el paseo al aire libre. Cada local tiene su propio horario.",
+    "source": {
+      "url": "https://visitquito.ec/es/experiencias-culturales-en-la-ronda/",
+      "checked": "2026-11-28"
+    }
+  },
+  {
+    "id": "plaza-grande",
+    "title": "Plaza Grande",
+    "categories": [
+      "turismo"
+    ],
+    "summary": "Pasea por la Plaza de la Independencia y observa los edificios históricos que la rodean.",
+    "zone": "Centro Histórico",
+    "address": "García Moreno y Chile",
+    "durationMinutes": 30,
+    "hours": {
+      "0": { "open": "09:00", "close": "18:00" },
+      "1": { "open": "09:00", "close": "18:00" },
+      "2": { "open": "09:00", "close": "18:00" },
+      "3": { "open": "09:00", "close": "18:00" },
+      "4": { "open": "09:00", "close": "18:00" },
+      "5": { "open": "09:00", "close": "18:00" },
+      "6": { "open": "09:00", "close": "18:00" }
+    },
+    "admission": 0,
+    "note": "Franja sugerida para el paseo al aire libre.",
+    "source": {
+      "url": "https://pichinchaesturismo.com/en-ec/pichincha/quito/rutas-gastronomicas/ruta-sabores-plaza-grande-am7lk0fem",
+      "checked": "2026-11-28"
+    }
+  }
+]

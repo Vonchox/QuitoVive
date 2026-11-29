@@ -296,5 +296,23 @@ nav a:hover, nav a[aria-current] { text-decoration: underline; text-underline-of
 .plan-card .itinerary li > div { min-width: 0; }
 .plan-card .itinerary p { margin: 5px 0; }
 .map-link { display: inline-block; margin-top: 5px; font-weight: 700; }
-.food-stop .step-number { background: var(--lime); }
 @media (max-width: 650px) { .plan-grid { grid-template-columns: 1fr; } }
+
+.place-filters { flex-wrap: wrap; gap: 8px; margin-bottom: 24px; }
+.place-filters a { padding: 8px 12px; border: 1px solid var(--ink); border-radius: 4px; }
+.place-filters a[aria-current] { background: var(--lime); text-decoration: none; }
+.place-card { scroll-margin-top: 16px; }
+.place-card:target { outline: 3px solid var(--ink); outline-offset: 3px; }
+.place-card h2 { margin: 0 0 8px; font-size: clamp(1.4rem, 2.4vw, 1.95rem); }
+.place-card .eyebrow { margin-bottom: 8px; font-size: .67rem; }
+.place-card dl { margin: 0 0 14px; font-size: .85rem; }
+.place-card dt { font-weight: 700; }
+.place-card dd { margin: 0 0 8px; }
+.place-card dd span { display: block; }
+.place-links { display: flex; flex-wrap: wrap; gap: 8px 16px; margin-top: auto; }
+.place-card small { margin-top: 10px; color: var(--muted); }
+
+@media (max-width: 380px) {
+  .site-header nav { gap: 9px; }
+  .site-header nav a { font-size: .8rem; }
+}
