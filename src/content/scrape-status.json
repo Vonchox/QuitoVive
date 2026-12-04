@@ -1,6 +1,6 @@
 {
-  "lastAttempt": "2026-11-26",
-  "lastSuccess": "2026-11-26",
+  "lastAttempt": "2026-12-04",
+  "lastSuccess": "2026-12-04",
   "status": "partial",
   "source": "https://visitquito.ec/es/eventos/",
   "sources": [
@@ -8,8 +8,8 @@
       "id": "visitquito",
       "name": "Visit Quito",
       "url": "https://visitquito.ec/es/eventos/",
-      "status": "ok",
-      "count": 14,
+      "status": "failed",
+      "count": 0,
       "lastSuccess": "2026-11-26"
     },
     {
@@ -18,7 +18,7 @@
       "url": "https://www.casadelamusica.ec/programacion",
       "status": "ok",
       "count": 11,
-      "lastSuccess": "2026-11-26"
+      "lastSuccess": "2026-12-04"
     },
     {
       "id": "teatrosucre",
@@ -29,10 +29,11 @@
       "lastSuccess": "2026-11-25"
     }
   ],
-  "discovered": 25,
+  "discovered": 11,
   "withImages": 19,
   "withDescriptions": 17,
   "warnings": [
+    "Visit Quito cambió el formato de la agenda.",
     "HTTP 403 en https://teatrosucre.com/robots.txt"
   ]
 }
