@@ -1,0 +1,88 @@
+---
+import type { CollectionEntry } from 'astro:content';
+import EventVisual from '../../../components/EventVisual.astro';
+import PlaceCard from '../../../components/PlaceCard.astro';
+import Shell from '../../../layouts/Shell.astro';
+import { placeList } from '../../../lib/catalog';
+import { formatDate } from '../../../lib/dates.mjs';
+import { sitePath } from '../../../lib/paths';
+import { directionsLink, placeCategories, placeLabels, placeVisual, weeklyHours } from '../../../lib/places.mjs';
+
+export async function getStaticPaths() {
+  const places = await placeList();
+  return places.map(place => ({
+    params: { id: place.id },
+    props: {
+      place,
+      related: places.filter(other => other.id !== place.id && other.data.zone === place.data.zone).slice(0, 3),
+    },
+  }));
+}
+
+const { place, related } = Astro.props as { place: CollectionEntry<'places'>; related: CollectionEntry<'places'>[] };
+const { data } = place;
+const { image, visit } = data;
+const hours = weeklyHours(data);
+const category = data.categories[0];
+const address = `${data.title}, ${data.address}`;
+const price = visit?.priceNote ?? (data.consumption ? 'Según lo que pidas en el local' : data.admission === undefined
+  ? 'Consulta el precio vigente con el lugar' : data.admission === 0 ? 'Sin costo de ingreso' : `USD ${data.admission.toFixed(2)} por persona`);
+---
+<Shell title={`${data.title} · Guía de visita | QuitoVive`} description={data.summary} active="explorar">
+  <section class="place-hero" aria-labelledby="place-title">
+    <div class="wrap place-hero-inner">
+      <div class="place-hero-copy">
+        <a class="text-link back" href={sitePath(`explorar/${category}/#${place.id}`)}>← {placeCategories[category]}</a>
+        <p class="eyebrow">{placeLabels[category]} · {data.zone}</p>
+        <h1 id="place-title">{data.title}</h1>
+        <p>{data.summary}</p>
+        <div class="actions">
+          <a class="button" href="#como-llegar">Cómo llegar <span aria-hidden="true">↓</span></a>
+          <a class="button secondary" href="#antes-de-ir">Horarios y precios</a>
+        </div>
+      </div>
+      <figure class="place-hero-figure">
+        <div class="place-hero-image"><EventVisual info={placeVisual(data)} eager /></div>
+        {image && <figcaption>{image.caption && <>{image.caption} · </>}Foto de <a href={image.sourceUrl}>{image.credit}</a> · <a href={image.licenseUrl}>{image.license}</a></figcaption>}
+      </figure>
+    </div>
+  </section>
+  <div class="wrap section place-detail">
+    <div class="place-story">
+      {visit?.highlights.length && <section class="place-panel" data-motion-reveal aria-labelledby="que-hacer">
+        <h2 id="que-hacer">Qué hacer aquí</h2>
+        <ul class="place-highlights">{visit.highlights.map(highlight => <li>{highlight}</li>)}</ul>
+      </section>}
+      <section id="como-llegar" class="place-panel place-route" data-motion-reveal aria-labelledby="llegada-title">
+        <h2 id="llegada-title">Cómo llegar</h2>
+        <p class="place-address">{data.address}</p>
+        {visit?.directions && <p>{visit.directions}</p>}
+        <div class="actions">
+          {visit?.origin && <a class="button" href={directionsLink(address, visit.origin, visit.mode)} target="_blank" rel="noopener noreferrer">Ruta sugerida en Maps ↗</a>}
+          <a class:list={['button', { secondary: visit?.origin }]} href={directionsLink(address)} target="_blank" rel="noopener noreferrer">Cómo llegar desde donde estás ↗</a>
+        </div>
+      </section>
+    </div>
+    <aside id="antes-de-ir" class="info-box place-practical" aria-labelledby="visit-title" data-motion-reveal>
+      <h2 id="visit-title">Antes de ir</h2>
+      <dl>
+        <dt>Horario</dt>
+        <dd>{visit?.hoursNote ?? (hours.length ? <ul class="place-hours">{hours.map(row => <li>{row}</li>)}</ul> : 'Consulta el horario vigente con el lugar')}</dd>
+        <dt>Costo</dt><dd>{price}</dd>
+        <dt>Tiempo de visita</dt><dd>{data.durationMinutes} min aprox.</dd>
+      </dl>
+      {data.note && <p>{data.note}</p>}
+      <ul class="place-sources">
+        <li><a class="text-link" href={data.source.url} target="_blank" rel="noopener noreferrer">Consultar información del lugar ↗</a></li>
+        {visit?.sources?.map(source => <li><a class="text-link" href={source.url} target="_blank" rel="noopener noreferrer">{source.label} ↗</a></li>)}
+      </ul>
+      <p class="source-note"><small>Datos del catálogo revisados el <time datetime={data.source.checked}>{formatDate(data.source.checked)}</time>.</small></p>
+    </aside>
+  </div>
+  {related.length > 0 && <section class="plans-band" aria-labelledby="related-title">
+    <div class="wrap section">
+      <div class="section-head"><h2 id="related-title">Más en {data.zone}</h2><a class="text-link" href={sitePath('explorar/')}>Explorar todos los lugares ↗</a></div>
+      <div class="cards place-grid">{related.map(place => <PlaceCard place={place} compact />)}</div>
+    </div>
+  </section>}
+</Shell>

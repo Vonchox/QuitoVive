@@ -30,4 +30,13 @@ export const placeSchema = z.object({
     url: z.url().refine(url => url.startsWith('https://')),
     checked: z.iso.date(),
   }),
+  visit: z.object({
+    highlights: z.array(z.string().min(1)).min(1),
+    directions: z.string().min(1),
+    origin: z.string().min(1).optional(),
+    mode: z.enum(['walking', 'transit', 'driving']).optional(),
+    hoursNote: z.string().min(1).optional(),
+    priceNote: z.string().min(1).optional(),
+    sources: z.array(z.object({ label: z.string().min(1), url: z.url().refine(url => url.startsWith('https://')) })).optional(),
+  }).optional(),
 });

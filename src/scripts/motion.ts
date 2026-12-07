@@ -29,9 +29,9 @@ document.addEventListener('astro:page-load', () => {
       observer?.unobserve(entry.target);
     }
   }, { threshold: 0.05 });
-  document.querySelectorAll('.event-card').forEach(card => {
-    card.classList.add('reveal-card');
-    observer!.observe(card);
+  document.querySelectorAll('.event-card, [data-motion-reveal]').forEach(element => {
+    element.classList.add('reveal-card');
+    observer!.observe(element);
   });
 });
 document.addEventListener('astro:before-swap', () => observer?.disconnect());

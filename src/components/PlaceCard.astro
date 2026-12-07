@@ -1,0 +1,24 @@
+---
+import type { CollectionEntry } from 'astro:content';
+import { placePath } from '../lib/paths';
+import { placeLabels, placeVisual } from '../lib/places.mjs';
+import EventVisual from './EventVisual.astro';
+
+const { place, compact = false } = Astro.props as { place: CollectionEntry<'places'>; compact?: boolean };
+const { id, data } = place;
+const Heading = compact ? 'h3' : 'h2';
+---
+<article class="event-card place-card" id={id}>
+  <a class="place-card-link" href={placePath(id)} aria-label={`Abrir ficha de ${data.title}`}>
+    <div class="place-card-image">
+      <EventVisual info={placeVisual(data)} />
+      <span class="place-badge">{placeLabels[data.categories[0]]}</span>
+    </div>
+    <div class="card-body">
+      <span class="place-zone">{data.zone}</span>
+      <Heading>{data.title}</Heading>
+      {!compact && <p>{data.summary}</p>}
+      <span class="place-card-action">Ver ficha <span aria-hidden="true">↗</span></span>
+    </div>
+  </a>
+</article>

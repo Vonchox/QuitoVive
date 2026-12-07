@@ -1,5 +1,6 @@
 type GuideStop = {
   title: string;
+  placeId?: string;
   address: string;
   time: string;
   duration: string;
@@ -59,7 +60,7 @@ export const guides: Guide[] = [
     alternative: 'Si alguno cierra, sigue a pie hasta La Ronda por la calle Juan de Dios Morales. El paseo por la calle es gratuito.',
     stops: [
       {
-        title: 'Museo de la Ciudad', address: 'García Moreno S1-47 y Rocafuerte', time: '11:00', duration: '75 min',
+        title: 'Museo de la Ciudad', placeId: 'museo-de-la-ciudad', address: 'García Moreno S1-47 y Rocafuerte', time: '11:00', duration: '75 min',
         directions: 'Desde la Plaza de San Francisco, ve por Cuenca hacia Rocafuerte y sigue hasta García Moreno. Calcula 5–10 min a pie.', mode: 'walking',
         description: 'Empieza por la exposición sobre la historia social de Quito. Reserva unos minutos para recorrer los patios del antiguo hospital.',
         hours: 'El recorrido propone las 11:00 en días de apertura comunes a los dos museos. Revisa el cierre del día en la fuente.',
@@ -67,7 +68,7 @@ export const guides: Guide[] = [
         source: { label: 'Horarios y tarifas del museo', url: 'https://museosquito.gob.ec/espacios/museo-de-la-ciudad/' },
       },
       {
-        title: 'Museo del Carmen Alto', address: 'García Moreno y Rocafuerte, frente al Arco de la Reina', time: '12:20', duration: '60 min',
+        title: 'Museo del Carmen Alto', placeId: 'museo-del-carmen-alto', address: 'García Moreno y Rocafuerte, frente al Arco de la Reina', time: '12:20', duration: '60 min',
         directions: 'Al salir del Museo de la Ciudad, cruza García Moreno hacia el antiguo monasterio. Calcula 2–5 min a pie.', mode: 'walking',
         description: 'Recorre los patios y las salas dedicadas al arte religioso y a la vida conventual de las Carmelitas Descalzas.',
         hours: 'La tienda oficial publica franjas de 09:30–17:30 o de 11:00–19:00 según el día. Puedes consultar o comprar la entrada en línea.',
@@ -95,7 +96,7 @@ export const guides: Guide[] = [
     alternative: 'Si el café está cerrado, comienza directamente en Plaza Grande. Puedes buscar otra pausa en los locales abiertos de La Ronda.',
     stops: [
       {
-        title: 'Café Plaza Grande', address: 'García Moreno N5-16 y Chile', time: '15:00', duration: '45 min',
+        title: 'Café Plaza Grande', placeId: 'cafe-plaza-grande', address: 'García Moreno N5-16 y Chile', time: '15:00', duration: '45 min',
         directions: 'Desde San Francisco, toma Sucre hasta García Moreno. Continúa hacia la Plaza de la Independencia, hasta la esquina con Chile. Calcula 5–10 min a pie.', mode: 'walking',
         description: 'Pide una mesa con vista a la plaza y mira la carta de cafés y postres. Al salir, recorre el perímetro de Plaza Grande.',
         hours: 'Sugiero las 15:00. Confirma el horario o la disponibilidad con el hotel.',
@@ -103,7 +104,7 @@ export const guides: Guide[] = [
         source: { label: 'Carta y contacto de Café Plaza Grande', url: 'https://www.plazagrandequito.com/cafe-plaza-grande' },
       },
       {
-        title: 'La Ronda', address: 'Calle Juan de Dios Morales, acceso por la calle Venezuela', time: '16:00', duration: '40 min',
+        title: 'La Ronda', placeId: 'la-ronda', address: 'Calle Juan de Dios Morales, acceso por la calle Venezuela', time: '16:00', duration: '40 min',
         directions: 'Desde Plaza Grande, sigue por Venezuela hacia el sur hasta la calle Morales. Calcula 10–15 min a pie desde el café.', mode: 'walking',
         description: 'Pasea por la calle Morales y asómate a los talleres artesanales y locales que estén abiertos.',
         hours: 'El paseo es por espacio público. Cada local tiene su propio horario.',

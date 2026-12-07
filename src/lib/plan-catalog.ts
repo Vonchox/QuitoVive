@@ -4,7 +4,7 @@ import { todayInQuito, timeInQuito } from './dates.mjs';
 import { guides } from './guides';
 import { makePlans } from './plans.mjs';
 import { placeLabels, placeVisual } from './places.mjs';
-import { sitePath } from './paths';
+import { placePath, sitePath } from './paths';
 
 async function loadPlans() {
   const [events, places] = await Promise.all([eventList(), placeList()]);
@@ -22,7 +22,7 @@ async function loadPlans() {
         query: event ? address : `${title}, ${address}`,
         label: event?.data.category ?? placeLabels[item.category],
         visual: event?.data ?? placeVisual(place.data),
-        href: sitePath(event ? `agenda/${event.id}/` : `explorar/#${place.id}`),
+        href: event ? sitePath(`agenda/${event.id}/`) : placePath(place.id),
       };
     });
     const route = items.map(item => [item.event?.id ?? item.place.id, item.time]);

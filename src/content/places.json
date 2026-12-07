@@ -1,6 +1,21 @@
 [
   {
     "id": "museo-de-la-ciudad",
+    "visit": {
+      "highlights": [
+        "Empieza por las salas de historia de Quito y fíjate en cómo cambia la vida cotidiana entre épocas.",
+        "Deja tiempo para los patios del antiguo Hospital San Juan de Dios. Al salir, puedes cruzar al Museo del Carmen Alto."
+      ],
+      "directions": "Desde San Francisco, ve hacia Rocafuerte por la calle Cuenca y continúa hasta García Moreno. La entrada está junto al Arco de la Reina.",
+      "origin": "Estación San Francisco, Metro de Quito",
+      "mode": "walking",
+      "sources": [
+        {
+          "label": "Estaciones y horarios del Metro",
+          "url": "https://metrodequito.gob.ec/estaciones/"
+        }
+      ]
+    },
     "title": "Museo de la Ciudad",
     "categories": [
       "museos"
@@ -56,6 +71,21 @@
   },
   {
     "id": "museo-del-carmen-alto",
+    "visit": {
+      "highlights": [
+        "Busca las piezas de arte religioso y los espacios que cuentan cómo era la vida diaria en el antiguo monasterio.",
+        "Detente en los patios y corredores. Si tienes tiempo, combina la visita con el Museo de la Ciudad, al otro lado de la calle."
+      ],
+      "directions": "Desde la estación San Francisco, dirígete a García Moreno y Rocafuerte. El ingreso está frente al Arco de la Reina.",
+      "origin": "Estación San Francisco, Metro de Quito",
+      "mode": "walking",
+      "sources": [
+        {
+          "label": "Estaciones y horarios del Metro",
+          "url": "https://metrodequito.gob.ec/estaciones/"
+        }
+      ]
+    },
     "title": "Museo del Carmen Alto",
     "categories": [
       "museos"
@@ -111,6 +141,21 @@
   },
   {
     "id": "museo-interactivo-de-ciencia",
+    "visit": {
+      "highlights": [
+        "Reserva tiempo para experimentar en las salas en vez de recorrerlas de paso. Es una salida para probar y conversar en familia.",
+        "Pregunta en la entrada qué talleres o demostraciones se ofrecen ese día y si requieren reserva."
+      ],
+      "directions": "Dirígete a Sincholagua, junto a la avenida Maldonado, en Chimbacalle. Si vas en Metro, puedes usar la estación Chimbacalle como punto de partida para el tramo a pie.",
+      "origin": "Estación Chimbacalle, Metro de Quito",
+      "mode": "walking",
+      "sources": [
+        {
+          "label": "Estaciones y horarios del Metro",
+          "url": "https://metrodequito.gob.ec/estaciones/"
+        }
+      ]
+    },
     "title": "Museo Interactivo de Ciencia",
     "categories": [
       "museos"
@@ -182,6 +227,19 @@
   },
   {
     "id": "yaku",
+    "visit": {
+      "highlights": [
+        "Busca la sala de burbujas y las actividades interactivas sobre el agua. Consulta la agenda del día si vas con niños.",
+        "Asómate a las terrazas si están abiertas. Desde allí se distingue el Centro Histórico y cómo el barrio El Placer sube por la ladera."
+      ],
+      "directions": "El museo está en el barrio El Placer. Para llegar en vehículo, usa el acceso de Bolívar y Rocafuerte. Confirma el ingreso peatonal antes de subir por el barrio.",
+      "sources": [
+        {
+          "label": "Ingresos y reservas de Yaku",
+          "url": "https://tienda.fundacionmuseosquito.gob.ec/producto/yaku-parque-museo-del-agua/"
+        }
+      ]
+    },
     "title": "Yaku Parque Museo del Agua",
     "categories": [
       "museos",
@@ -238,6 +296,13 @@
   },
   {
     "id": "centro-de-arte-contemporaneo",
+    "visit": {
+      "highlights": [
+        "Consulta las exposiciones abiertas antes de ir. Dedica tiempo a una sala o instalación que te interese.",
+        "Recorre los patios del antiguo Hospital Militar y observa cómo la arquitectura del edificio convive con las muestras."
+      ],
+      "directions": "El acceso está en la esquina de Montevideo y Luis Dávila, en San Juan. Si prefieres evitar las cuestas, pide que te dejen en esa esquina."
+    },
     "title": "Centro de Arte Contemporáneo",
     "categories": [
       "museos"
@@ -288,6 +353,21 @@
   },
   {
     "id": "casa-del-alabado",
+    "visit": {
+      "highlights": [
+        "Elige algunas piezas de cerámica, piedra o concha y fíjate en las diferencias de material y uso entre ellas.",
+        "Recorre el patio de la casa patrimonial. Pregunta por los recorridos guiados si quieres entender mejor la colección."
+      ],
+      "directions": "Desde San Francisco, cruza hacia la calle Cuenca y busca la entrada entre Bolívar y Rocafuerte.",
+      "origin": "Estación San Francisco, Metro de Quito",
+      "mode": "walking",
+      "sources": [
+        {
+          "label": "Estaciones y horarios del Metro",
+          "url": "https://metrodequito.gob.ec/estaciones/"
+        }
+      ]
+    },
     "title": "Museo Casa del Alabado",
     "categories": [
       "museos"
@@ -335,6 +415,21 @@
   },
   {
     "id": "cafe-plaza-grande",
+    "visit": {
+      "highlights": [
+        "Si hay una mesa junto a la ventana, desde allí puedes ver el movimiento de la Plaza de la Independencia.",
+        "Consulta la carta de café y postres. El paseo se puede continuar por la calle García Moreno hacia La Compañía."
+      ],
+      "directions": "Desde San Francisco, toma Sucre hasta García Moreno. Sigue hacia Plaza Grande hasta la esquina de la calle Chile.",
+      "origin": "Estación San Francisco, Metro de Quito",
+      "mode": "walking",
+      "sources": [
+        {
+          "label": "Estaciones y horarios del Metro",
+          "url": "https://metrodequito.gob.ec/estaciones/"
+        }
+      ]
+    },
     "title": "Café Plaza Grande",
     "categories": [
       "cafeterias"
@@ -391,6 +486,13 @@
   },
   {
     "id": "cafe-omi",
+    "visit": {
+      "highlights": [
+        "Haz una pausa de café antes o después de tu recorrido por La Pradera.",
+        "Si quieres presupuestar un café y algo ligero, consulta la carta o pregunta por las opciones del día."
+      ],
+      "directions": "Busca el local en la avenida Amazonas, cerca del cruce con Mariana de Jesús. Usa el enlace del establecimiento para confirmar el punto exacto."
+    },
     "title": "Café Omi",
     "categories": [
       "cafeterias"
@@ -417,6 +519,13 @@
   },
   {
     "id": "rayuela",
+    "visit": {
+      "highlights": [
+        "Date tiempo para hojear libros y pide una recomendación según lo último que disfrutaste leer.",
+        "Si quieres combinar libros y café, confirma con el local el horario de atención de ambos espacios."
+      ],
+      "directions": "La librería está en La Floresta, en la avenida La Coruña y Jacinto Bejarano. Usa la intersección como referencia al llegar."
+    },
     "title": "Librería Rayuela",
     "categories": [
       "librerias",
@@ -444,6 +553,21 @@
   },
   {
     "id": "libreria-luz",
+    "visit": {
+      "highlights": [
+        "Dedica una parte de la visita a buscar una lectura local o a comparar distintas ediciones.",
+        "Combina la parada con un paseo hacia la Plaza del Teatro, por el sector de la calle Manabí."
+      ],
+      "directions": "Busca el local en Venezuela y Manabí. Desde la calle García Moreno, ve por Manabí hacia el sector de la Plaza del Teatro.",
+      "origin": "Estación San Francisco, Metro de Quito",
+      "mode": "walking",
+      "sources": [
+        {
+          "label": "Estaciones y horarios del Metro",
+          "url": "https://metrodequito.gob.ec/estaciones/"
+        }
+      ]
+    },
     "title": "Librería Luz",
     "categories": [
       "librerias"
@@ -470,6 +594,21 @@
   },
   {
     "id": "biblioteca-federico-gonzalez-suarez",
+    "visit": {
+      "highlights": [
+        "Es una parada para leer o consultar material con calma en el Centro Histórico.",
+        "Si buscas una obra concreta, pregunta por la disponibilidad en el catálogo de la red municipal y por las condiciones de préstamo."
+      ],
+      "directions": "Está junto a Plaza Grande, en García Moreno y Eugenio Espejo. Desde San Francisco puedes acercarte a pie por el Centro Histórico.",
+      "origin": "Estación San Francisco, Metro de Quito",
+      "mode": "walking",
+      "sources": [
+        {
+          "label": "Estaciones y horarios del Metro",
+          "url": "https://metrodequito.gob.ec/estaciones/"
+        }
+      ]
+    },
     "title": "Biblioteca Federico González Suárez",
     "categories": [
       "bibliotecas"
@@ -517,6 +656,13 @@
   },
   {
     "id": "biblioteca-san-marcos",
+    "visit": {
+      "highlights": [
+        "Aprovecha la visita para consultar libros de la red municipal o hacer un rato de lectura en el barrio.",
+        "Al salir, recorre la calle Junín y fíjate en las fachadas de San Marcos."
+      ],
+      "directions": "Entra al barrio por la calle Junín y busca el cruce con Javier Gutiérrez. Usa el punto del mapa para confirmar el ingreso."
+    },
     "title": "Biblioteca San Marcos",
     "categories": [
       "bibliotecas"
@@ -564,6 +710,21 @@
   },
   {
     "id": "biblioteca-el-ejido",
+    "visit": {
+      "highlights": [
+        "Combina un rato de lectura con un paseo por El Ejido. La biblioteca está dentro del parque.",
+        "Si quieres llevarte libros en préstamo, consulta los requisitos del carné de la Red Metropolitana de Bibliotecas."
+      ],
+      "directions": "Desde el Metro El Ejido, dirígete al parque por la esquina de las avenidas Patria y 6 de Diciembre.",
+      "origin": "Estación El Ejido, Metro de Quito",
+      "mode": "walking",
+      "sources": [
+        {
+          "label": "Estaciones y horarios del Metro",
+          "url": "https://metrodequito.gob.ec/estaciones/"
+        }
+      ]
+    },
     "title": "Biblioteca El Ejido",
     "categories": [
       "bibliotecas"
@@ -611,6 +772,13 @@
   },
   {
     "id": "tres-gatos",
+    "visit": {
+      "highlights": [
+        "Deja tiempo para mirar los libros antes de sentarte. Es una parada que se puede hacer junto a un paseo por La Mariscal.",
+        "Si planeas ir por un libro o encuentro específico, confirma su disponibilidad antes de salir."
+      ],
+      "directions": "La cafetería está en José Tamayo y Veintimilla, en La Mariscal. Consulta en Maps el tramo desde la parada que te quede mejor."
+    },
     "title": "Tres Gatos Cafetería Librería",
     "categories": [
       "cafeterias",
@@ -668,6 +836,21 @@
   },
   {
     "id": "museo-nacional-del-ecuador",
+    "visit": {
+      "highlights": [
+        "Empieza por las colecciones arqueológicas y compara cómo se representan figuras y objetos cotidianos.",
+        "Si tienes poco tiempo, elige una sala e identifica las piezas que más te interesen antes de saltar a otra exposición."
+      ],
+      "directions": "Desde la estación El Ejido, camina hacia la Casa de la Cultura por la avenida Patria, junto al cruce con 6 de Diciembre.",
+      "origin": "Estación El Ejido, Metro de Quito",
+      "mode": "walking",
+      "sources": [
+        {
+          "label": "Estaciones y horarios del Metro",
+          "url": "https://metrodequito.gob.ec/estaciones/"
+        }
+      ]
+    },
     "title": "Museo Nacional del Ecuador",
     "categories": [
       "museos"
@@ -718,6 +901,21 @@
   },
   {
     "id": "parque-el-ejido",
+    "visit": {
+      "highlights": [
+        "Recorre los senderos y busca un punto de descanso cerca de la entrada por la avenida Patria.",
+        "Completa el paseo con la biblioteca del parque o el Museo Nacional al otro lado de la avenida."
+      ],
+      "directions": "La estación El Ejido te deja junto al parque. Busca el acceso de la avenida Patria con 6 de Diciembre.",
+      "origin": "Estación El Ejido, Metro de Quito",
+      "mode": "walking",
+      "sources": [
+        {
+          "label": "Estaciones y horarios del Metro",
+          "url": "https://metrodequito.gob.ec/estaciones/"
+        }
+      ]
+    },
     "title": "Parque El Ejido",
     "categories": [
       "turismo"
@@ -773,6 +971,21 @@
   },
   {
     "id": "la-ronda",
+    "visit": {
+      "highlights": [
+        "Recorre la calle Morales a pie para ver los balcones y asomarte a los talleres o locales que estén abiertos.",
+        "Si buscas un café o un dulce tradicional, revisa qué sitios están atendiendo antes de elegir la parada."
+      ],
+      "directions": "Desde el sector de San Francisco, baja hacia la calle Rocafuerte y continúa hasta el acceso de La Ronda por Venezuela o Guayaquil.",
+      "origin": "Estación San Francisco, Metro de Quito",
+      "mode": "walking",
+      "sources": [
+        {
+          "label": "Estaciones y horarios del Metro",
+          "url": "https://metrodequito.gob.ec/estaciones/"
+        }
+      ]
+    },
     "title": "Paseo por La Ronda",
     "categories": [
       "turismo"
@@ -828,6 +1041,21 @@
   },
   {
     "id": "plaza-grande",
+    "visit": {
+      "highlights": [
+        "Da la vuelta a la plaza y ubica la Catedral, el Palacio de Carondelet y el Palacio Arzobispal.",
+        "Sigue por García Moreno si quieres combinar la plaza con La Compañía o parar a tomar café en la esquina con Chile."
+      ],
+      "directions": "Desde la estación San Francisco, toma la calle Sucre hasta García Moreno y avanza hacia el cruce con Chile.",
+      "origin": "Estación San Francisco, Metro de Quito",
+      "mode": "walking",
+      "sources": [
+        {
+          "label": "Estaciones y horarios del Metro",
+          "url": "https://metrodequito.gob.ec/estaciones/"
+        }
+      ]
+    },
     "title": "Plaza Grande",
     "categories": [
       "turismo"
@@ -883,13 +1111,35 @@
   },
   {
     "id": "el-panecillo",
+    "visit": {
+      "highlights": [
+        "Empieza por la explanada. Busca los tejados del Centro Histórico hacia el norte y cambia de lado para ver cómo se extiende Quito hacia el sur.",
+        "Dentro del monumento hay una muestra sobre su construcción. Antes de subir al mirador alto, consulta cómo es el acceso por las escaleras.",
+        "Fíjate en las alas y la serpiente bajo los pies. La escultura de aluminio retoma la Virgen de Legarda que se puede ver en la iglesia de San Francisco."
+      ],
+      "directions": "Desde el Metro San Francisco, toma un taxi o un vehículo de aplicación hasta el monumento por General Melchor Aymerich. El Quito Tour Bus también conecta San Francisco con El Panecillo. Confirma la parada y el regreso antes de subir.",
+      "origin": "Estación San Francisco, Metro de Quito",
+      "mode": "driving",
+      "hoursNote": "Interior del monumento, según el operador. Lunes a miércoles 09:00–17:00; jueves a domingo 09:00–21:00. Confirma si hay cambios por eventos o feriados.",
+      "priceNote": "Entrada general al monumento USD 1,00. Tarifa especial publicada USD 0,50; consulta a quién aplica. El transporte se paga aparte.",
+      "sources": [
+        {
+          "label": "Historia de la Virgen de El Panecillo",
+          "url": "https://virgendelpanecillo.org/"
+        },
+        {
+          "label": "Paradas y horarios del Quito Tour Bus",
+          "url": "https://quitotourbus.com/quito-city-tour"
+        }
+      ]
+    },
     "title": "El Panecillo y la Virgen de Quito",
     "categories": [
       "turismo"
     ],
     "summary": "Sube al mirador de la Virgen de Quito para ver el Centro Histórico y el valle.",
     "zone": "Centro Histórico",
-    "address": "Cerro El Panecillo, Quito",
+    "address": "General Melchor Aymerich, cumbre de El Panecillo",
     "durationMinutes": 90,
     "note": "Confirma acceso, horarios y transporte antes de ir.",
     "image": {
@@ -901,12 +1151,27 @@
       "sourceUrl": "https://commons.wikimedia.org/wiki/File:El_Panecillo.JPG"
     },
     "source": {
-      "url": "https://visitquito.ec/es/las-7-maravillas-del-mundo-de-quito-guia-para-tu-proxima-visita/",
-      "checked": "2026-11-28"
+      "url": "https://virgendelpanecillo.org/servicios/",
+      "checked": "2026-12-06"
     }
   },
   {
     "id": "basilica-voto-nacional",
+    "visit": {
+      "highlights": [
+        "Mira la fachada desde la calle y busca las figuras de fauna ecuatoriana en sus remates.",
+        "Pregunta qué torres están abiertas antes de comprar entrada. Las escaleras y el vértigo cambian mucho la experiencia."
+      ],
+      "directions": "Desde el Metro La Alameda, continúa por el sector de San Blas hacia la esquina de Venezuela y Carchi. El último tramo tiene pendiente.",
+      "origin": "Estación La Alameda, Metro de Quito",
+      "mode": "walking",
+      "sources": [
+        {
+          "label": "Estaciones y horarios del Metro",
+          "url": "https://metrodequito.gob.ec/estaciones/"
+        }
+      ]
+    },
     "title": "Basílica del Voto Nacional",
     "categories": [
       "turismo"
@@ -931,6 +1196,21 @@
   },
   {
     "id": "iglesia-san-francisco",
+    "visit": {
+      "highlights": [
+        "Mira la fachada y la amplitud de la plaza desde el lado de Cuenca antes de entrar.",
+        "Si el templo está abierto, busca el altar mayor. La Virgen de Legarda permite conectar esta visita con el monumento de El Panecillo."
+      ],
+      "directions": "Sal del Metro San Francisco hacia la plaza. La fachada de la iglesia y el convento queda frente a la explanada.",
+      "origin": "Estación San Francisco, Metro de Quito",
+      "mode": "walking",
+      "sources": [
+        {
+          "label": "Estaciones y horarios del Metro",
+          "url": "https://metrodequito.gob.ec/estaciones/"
+        }
+      ]
+    },
     "title": "Plaza e iglesia de San Francisco",
     "categories": [
       "turismo"
@@ -955,6 +1235,21 @@
   },
   {
     "id": "iglesia-compania",
+    "visit": {
+      "highlights": [
+        "Desde la calle, fíjate en el trabajo en piedra de la fachada barroca.",
+        "Si entras, dedica tiempo a los retablos y la decoración dorada. Consulta las condiciones de fotografía antes de sacar el celular."
+      ],
+      "directions": "Desde San Francisco, sigue por Sucre hasta la esquina con García Moreno, donde está el ingreso al templo.",
+      "origin": "Estación San Francisco, Metro de Quito",
+      "mode": "walking",
+      "sources": [
+        {
+          "label": "Estaciones y horarios del Metro",
+          "url": "https://metrodequito.gob.ec/estaciones/"
+        }
+      ]
+    },
     "title": "Iglesia de la Compañía de Jesús",
     "categories": [
       "turismo"
@@ -979,6 +1274,13 @@
   },
   {
     "id": "teleferiqo",
+    "visit": {
+      "highlights": [
+        "La vista cambia entre la estación baja y Cruz Loma. Si las nubes cubren la ciudad, deja margen para caminar o esperar a que se abra el cielo.",
+        "Si piensas caminar en la parte alta, consulta las condiciones del sendero y lleva abrigo. Reserva tiempo para el descenso."
+      ],
+      "directions": "Selecciona la estación base del TelefériQo por el acceso de La Comuna, junto a la avenida Occidental. Confirma la operación antes de pedir el traslado."
+    },
     "title": "TelefériQo",
     "categories": [
       "turismo"
@@ -1040,6 +1342,13 @@
   },
   {
     "id": "mitad-del-mundo",
+    "visit": {
+      "highlights": [
+        "Ubica la línea ecuatorial del complejo y recorre el entorno del monumento.",
+        "Comprueba qué exposiciones incluye la entrada y reserva más tiempo si quieres combinar el complejo con otro punto de San Antonio."
+      ],
+      "directions": "El complejo está en San Antonio de Pichincha. Usa el mapa para calcular el trayecto por la avenida Manuel Córdova Galarza y deja margen para el regreso."
+    },
     "title": "Ciudad Mitad del Mundo",
     "categories": [
       "turismo"
@@ -1064,6 +1373,13 @@
   },
   {
     "id": "libreria-cosmonauta",
+    "visit": {
+      "highlights": [
+        "Haz una parada para curiosear entre libros y preguntar por novedades o actividades de lectura.",
+        "Si tu visita es para un evento o por un título específico, consulta la programación o disponibilidad antes de ir."
+      ],
+      "directions": "Busca el cruce de Giacomo Rocca y Bosmediano en Bellavista. Confirma el horario antes de desplazarte al barrio."
+    },
     "title": "Librería Cosmonauta",
     "categories": [
       "librerias"
@@ -1089,6 +1405,21 @@
   },
   {
     "id": "libreria-espanola-ejido",
+    "visit": {
+      "highlights": [
+        "Piensa qué tipo de libro buscas y consulta en el local si tiene ejemplares o puede reservarlos.",
+        "Puedes combinar la visita con un paseo por El Ejido. Guarda la dirección exacta de esta sucursal si vas a recoger un pedido."
+      ],
+      "directions": "Busca la sucursal en la avenida 10 de Agosto y Asunción. Puedes calcular desde la estación El Ejido el tramo a pie hasta la avenida.",
+      "origin": "Estación El Ejido, Metro de Quito",
+      "mode": "walking",
+      "sources": [
+        {
+          "label": "Estaciones y horarios del Metro",
+          "url": "https://metrodequito.gob.ec/estaciones/"
+        }
+      ]
+    },
     "title": "Librería Española · El Ejido",
     "categories": [
       "librerias"

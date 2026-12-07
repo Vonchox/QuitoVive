@@ -6,7 +6,7 @@ import { formatDate } from '../../../lib/dates.mjs';
 import { guideChecked } from '../../../lib/guides';
 import { planCatalog, type PublishedGuide } from '../../../lib/plan-catalog';
 import { directionsLink, mapLink } from '../../../lib/places.mjs';
-import { sitePath } from '../../../lib/paths';
+import { placePath, sitePath } from '../../../lib/paths';
 
 export async function getStaticPaths() {
   return (await planCatalog()).guides.map(guide => ({ params: { id: guide.id }, props: { guide } }));
@@ -52,6 +52,7 @@ const route = walk ? directionsLink(query(last), guide.start, 'walking', guide.s
               <p><strong>Horario.</strong> {stop.hours}</p>
               <p><strong>Precio.</strong> {stop.price}</p>
               <div class="guide-links">
+                {stop.placeId && <a class="text-link" href={placePath(stop.placeId)}>Ver ficha del lugar ↗</a>}
                 <a class="text-link" href={directionsLink(query(stop), index ? query(guide.stops[index - 1]) : guide.start, stop.mode)} target="_blank" rel="noopener noreferrer">Ver tramo en Maps ↗</a>
                 <a class="text-link" href={stop.source.url} target="_blank" rel="noopener noreferrer">{stop.source.label} ↗</a>
               </div>
