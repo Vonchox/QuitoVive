@@ -3,28 +3,48 @@ import { placePath, sitePath } from '../lib/paths';
 ---
 <figure class="hero-figure">
   <svg class="hero-art" viewBox="0 0 565 430" role="img" aria-labelledby="panecillo-illustration" focusable="false">
-    <title id="panecillo-illustration">La Virgen del Panecillo sobre Quito, con montañas moradas y un sol amarillo</title>
+    <title id="panecillo-illustration">La Virgen del Panecillo sobre el Centro Histórico de Quito, con un nevado, el teleférico y dos colibríes</title>
     <defs>
       <pattern id="hero-dots" width="10" height="10" patternUnits="userSpaceOnUse"><path d="M1 1h4v4H1z" fill="#171931" opacity=".46"/></pattern>
       <pattern id="hero-paper" width="8" height="8" patternUnits="userSpaceOnUse"><path d="M1 1h4v4H1z" fill="#171931" opacity=".30"/></pattern>
       <path id="hero-ridge" d="M1 302h28v-18h29v-20h27v-20h27v-24h24v-28h27v-26h31v-33h22v-21h34v13h22v21h28v22h20v20h26v-18h20v-27h21v-21h27v23h24v22h25v22h24v24h28v25h25v18h26v102H1z"/>
+      <path id="hero-snowpeak" d="M298 167h8v-8h8v-8h8v-8h8v-8h8v-8h7v-8h7v-8h7v-8h9v4h6v5h8v-5h5v4h5v7h5v20h-21v27h-21v19h-26v-17z"/>
+      <g id="hero-cabin" stroke="#20213c" stroke-width="1.35" stroke-linejoin="round">
+        <circle r="2" fill="#efff39"/>
+        <path d="M0 2v5l-4 6" fill="none"/>
+        <path d="M-6 13H6l4 8-3 4H-7l-3-4z" fill="#ad8af6"/>
+        <path d="M-7 16H7l3 5h-20z" fill="#efff39"/>
+        <path d="M-3 16v5m6-5v5"/>
+      </g>
+      <g id="hero-hummingbird" stroke="#20213c" stroke-width="1.45" stroke-linecap="square" stroke-linejoin="round">
+        <path d="m5 0-9-4-10-9-3 1 4 6 5 5-5-2 3 5 6 4-4 7-5 5 3 2 6-5 7-5 5-7z" fill="#a985f0"/>
+        <path d="m-12-8 7 5 6 2-2 3-6-2z" fill="#f4fa67" stroke="none"/>
+        <path d="M-3 10l7-9 4-5h6l3 3-2 4-5 2-5 6-5 2z" fill="#a985f0"/>
+        <path d="M12 2l-3 5-5 4-4 1 3-4 3-5z" fill="#efff39" stroke="none"/>
+        <path d="M16-1h11m-15-1h.5" fill="none"/>
+      </g>
     </defs>
     <path d="M5 359H548M6 110H550M105 40v369m357-369v369" stroke="#171931" stroke-dasharray="2 7" opacity=".4"/>
     <g class="hero-sun"><circle cx="295" cy="198" r="150" fill="#efff39"/><circle cx="295" cy="198" r="150" fill="url(#hero-paper)"/></g>
-    <path class="hero-star" d="M78 131l89-45m-43-24 7 93" fill="none" stroke="#9563f1" stroke-width="19" stroke-linecap="round"/>
+    <path class="hero-star" d="M102 122l86-42m-42-23 6 92" fill="none" stroke="#9563f1" stroke-width="19" stroke-linecap="round"/>
     <path class="hero-pixels" d="M491 48h13v13h-13zm22 22h13v13h-13zm-45 1h13v13h-13zm23 22h13v13h-13zm45 0h13v13h-13zm0-45h13v13h-13z" fill="#9563f1"/>
-    <g class="hero-mountain"><use href="#hero-ridge" fill="#ad8af6" stroke="#171931" stroke-width="2"/><use href="#hero-ridge" fill="url(#hero-dots)"/></g>
-    <g class="hero-peak" stroke="#20213c" stroke-linejoin="round">
-      <path d="M76 347l49-28 28-10 29-21 27-9 19-16h100l45 15 26 9 33 25 29 14 28 22z" fill="#ad8af6" stroke-width="2.5"/>
-      <path d="M76 347l49-28 28-10 29-21 27-9 19-16h100l45 15 26 9 33 25 29 14 28 22z" fill="url(#hero-dots)" stroke="none"/>
-      <path d="M267 263h28v9h11v9h11v9h12v9h12v9h12v9h-33v-9h-11v-9h-11v-9h-11v-9h-11v-9h-9z" fill="#c0a3fb" stroke-width="2"/>
-      <path d="M276 272h30m-19 9h30m-19 9h31m-20 9h32m-21 9h33" fill="none" stroke-width="1.4"/>
+    <g class="hero-mountain">
+      <use href="#hero-ridge" fill="#ad8af6" stroke="#171931" stroke-width="2"/>
+      <use href="#hero-ridge" fill="url(#hero-dots)"/>
+      <use href="#hero-snowpeak" fill="#ad8af6"/>
+      <path d="M298 167h8v-8h8v-8h8v-8h8v-8h8v-8h7v-8h7v-8h7v-8h9v4h6v5h8v-5h5v4h5v7h5v20h-21v17h-4v-13h-5v13h-5v-12h-6v7h-6v6h-6v6h-5v-7h-5v5h-6v6z" fill="#fffdf8"/>
+      <use href="#hero-snowpeak" fill="none" stroke="#20213c" stroke-width="2.2" stroke-linejoin="round"/>
     </g>
-    <image class="hero-monument" href={sitePath('virgen-del-panecillo.webp')} x="161" y="9" width="229" height="258" preserveAspectRatio="xMidYMax meet" />
-    <g class="hero-city">
-      <path d="M43 334h36v-19h42v-16h32v-21h30v15h25v-9h26v14h30v24h63v-10h34v-20h29v-18h30v14h35v16h33v23h40v41H43z" fill="#212343"/>
-      <path class="city-line" d="M156 358v-29h11v-18h10v18h10v29m15 0v-47h14v-21h10v21h14v47m12 0v-16h15v-11h18v11h16v16m35 0v-42h10v-15h10v15h10v42m16 0v-28h27v28" stroke="#eaff32" stroke-width="2" fill="none"/>
+    <g class="hero-cableway">
+      <path d="M128 226 246 105" fill="none" stroke="#20213c" stroke-width="1.55"/>
+      <g transform="translate(160 193.2)"><use class="hero-cabin" href="#hero-cabin"/></g>
+      <g transform="translate(213 138.8)"><use class="hero-cabin hero-cabin-upper" href="#hero-cabin"/></g>
     </g>
+    <g transform="translate(417 84)"><use class="hero-bird" href="#hero-hummingbird"/></g>
+    <g transform="translate(467 112) scale(-.86 .86)"><use class="hero-bird hero-bird-returning" href="#hero-hummingbird"/></g>
+    <path class="hero-hill" d="M43 346h35v-12l62-35 34-9 32-23 31-17h105l36 13 39 22 39 27 63 31v26H43z" fill="#20213c"/>
+    <image class="hero-monument" href={sitePath('virgen-del-panecillo.webp')} x="154" y="10" width="229" height="246" preserveAspectRatio="xMidYMax meet" />
+    <image class="hero-city" href={sitePath('centro-historico-portada.webp')} x="86" y="150" width="409" height="219" preserveAspectRatio="xMidYMax meet" />
     <path d="M48 379h35m-18-17v34m444-23h34m-17-17v34" stroke="#171931" stroke-width="2"/>
     <text x="94" y="394" fill="#171931" font-size="13" font-family="monospace" font-weight="700" letter-spacing="3">PICHINCHA / QUITO</text>
   </svg>
