@@ -1,0 +1,7 @@
+---
+const { title } = Astro.props as { title: string };
+const url = new URL(Astro.url.pathname, Astro.site ?? Astro.url);
+const shareUrl = new URL('https://wa.me/');
+shareUrl.searchParams.set('text', `${title} | QuitoVive\n${url.href}`);
+---
+<a class="button secondary" href={shareUrl} target="_blank" rel="noopener noreferrer">Compartir por WhatsApp <span aria-hidden="true">↗</span></a>

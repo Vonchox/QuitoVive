@@ -298,6 +298,38 @@ nav a:hover, nav a[aria-current] { text-decoration: underline; text-underline-of
 .map-link { display: inline-block; margin-top: 5px; font-weight: 700; }
 @media (max-width: 650px) { .plan-grid { grid-template-columns: 1fr; } }
 
+.quick-plans { flex-wrap: wrap; gap: 10px; padding-top: 26px; }
+.quick-plans .button { min-height: 42px; }
+.plan-results { justify-content: end; margin-block: 12px; }
+.plan-group + .plan-group { margin-top: 46px; }
+.plan-group > h2 { margin-bottom: 16px; }
+.guide-grid { grid-template-columns: repeat(3, minmax(0, 1fr)); }
+.plan-card .card-body h3 { font-size: clamp(1.4rem, 3vw, 1.95rem); margin: 10px 0; }
+.plan-open { align-self: start; margin-top: auto; }
+.plan-card p + .plan-open, .plan-card .plan-cost + .plan-open { margin-top: 14px; }
+.guide-detail .detail-content section > p + .button { margin-top: 12px; }
+.guide-stops { display: grid; gap: 14px; padding-left: 34px; }
+.guide-stops li { padding-left: 8px; }
+.guide-stops li::marker { font: 750 1rem var(--mono); color: #5c32ac; }
+.guide-stops article { border: 1px solid var(--line); border-radius: 8px; background: white; padding: clamp(14px, 3vw, 22px); }
+.guide-stops h3 { font-size: clamp(1.4rem, 3vw, 2rem); margin: 7px 0; }
+.guide-stops article p { margin-block: 7px; }
+.guide-links { display: flex; flex-wrap: wrap; gap: 8px 16px; margin-top: 12px; }
+.guide-detail .guide-event { display: block; margin-bottom: 12px; }
+
+@media (max-width: 900px) { .guide-grid { grid-template-columns: repeat(2, minmax(0, 1fr)); } }
+@media (max-width: 650px) {
+  .nav-inner { flex-wrap: wrap; column-gap: 10px; row-gap: 4px; padding-block: 7px; }
+  .nav-inner nav { gap: clamp(8px, 2vw, 17px); flex-wrap: wrap; }
+  .nav-inner nav a { padding-block: 8px; }
+  .nav-inner .brand { font-size: 1.45rem; }
+  .nav-inner .brand img { margin-right: 5px; width: 24px; height: 24px; }
+  .footer-inner nav { gap: 12px; flex-wrap: wrap; }
+  .guide-grid { grid-template-columns: 1fr; }
+  .guide-stops { padding-left: 24px; }
+  .guide-stops li { padding-left: 3px; }
+}
+
 .place-filters { flex-wrap: wrap; gap: 8px; margin-bottom: 24px; }
 .place-filters a { padding: 8px 12px; border: 1px solid var(--ink); border-radius: 4px; }
 .place-filters a[aria-current] { background: var(--lime); text-decoration: none; }

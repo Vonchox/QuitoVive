@@ -1,47 +1,27 @@
 ---
 import EventVisual from './EventVisual.astro';
-import { sitePath } from '../lib/paths';
 import { formatDate } from '../lib/dates.mjs';
-import { mapLink, placeLabels, placeVisual } from '../lib/places.mjs';
-const { plan, hidden = false } = Astro.props;
-const { date } = plan;
-const items = plan.items.map(item => {
-  const { event, place } = item;
-  return {
-    ...item,
-    data: event?.data ?? place.data,
-    label: event?.data.category ?? placeLabels[item.category],
-    location: event?.data.venue ?? place.data.address,
-    href: event ? sitePath(`agenda/${event.id}/`) : sitePath(`explorar/#${place.id}`),
-    visual: event?.data ?? placeVisual(place.data),
-  };
-});
+import type { SuggestedPlan } from '../lib/plan-catalog';
+const { plan } = Astro.props as { plan: SuggestedPlan };
+const { date, items } = plan;
 ---
-<article class="event-card plan-card" hidden={hidden} data-plan data-date={date} data-times={plan.times.join(',')} data-cost={plan.cost ?? ''} data-consumption={String(plan.consumption)}>
-  <div class="plan-gallery" aria-label="Actividades sugeridas">
-    {items.map(item => <a class="plan-photo" href={item.href} aria-label={`Ver ${item.data.title}`}>
+<article class="event-card plan-card" data-plan data-date={date} data-times={plan.times.join(',')} data-types={plan.types.join('|')} data-zones={plan.zones.join('|')} data-cost={plan.cost ?? ''} data-consumption={String(plan.consumption)}>
+  <a class="plan-gallery" href={plan.href} aria-label={`Ver guía de ${plan.title}`}>
+    {items.map(item => <div class="plan-photo">
       <EventVisual info={item.visual} />
       <span>{item.time} · {item.label}</span>
-    </a>)}
-  </div>
+    </div>)}
+  </a>
   <div class="card-body">
     <div class="card-meta"><time datetime={date}>{formatDate(date)}</time><span>{items.length} {items.length === 1 ? 'PARADA' : 'PARADAS'}</span></div>
-    <h2>{plan.title}</h2>
-    <ol class="itinerary">
-      {items.map((item, index) => <li><span class="step-number">{String(index + 1).padStart(2, '0')}</span><div>
-        <strong><time datetime={item.time}>{item.time}</time> · {item.kind === 'place' ? item.label : item.location}</strong>
-        <a href={item.href}>{item.data.title} ↗</a>
-        <p>{item.data.summary}</p>
-        {item.alternatives.length > 0 && <p class="plan-alternatives">Otra función para esta parada · {item.alternatives.map((option, i) =>
-          <>{i > 0 && ' · '}<a href={sitePath(`agenda/${option.event.id}/`)}><time datetime={option.time}>{option.time}</time></a></>)}</p>}
-        <a class="map-link" href={mapLink(item.place ? item.data.title + ', ' + item.location : item.location)} target="_blank" rel="noopener noreferrer">Cómo llegar ↗</a>
-      </div></li>)}
-    </ol>
+    <h3>{plan.title}</h3>
+    <p>{items.map(item => item.title).join(' · ')}</p>
     <div class="plan-cost">
       <span>{plan.cost === undefined ? 'Entradas por confirmar' : plan.cost === 0 ? 'Sin costo de entrada' : `Entradas USD ${plan.cost.toFixed(2)} / persona`}</span>
       <strong data-plan-total>{plan.cost === undefined ? 'Consultar' : `USD ${(plan.cost * 2).toFixed(2)} para 2`}</strong>
     </div>
-    <p class="plan-footnote">Los traslados y las horas de visita son aproximados. {plan.consumption ? 'El consumo se suma aparte.' : 'Añade transporte u otros gastos al presupuesto.'}</p>
+    {plan.consumption && <p class="plan-footnote">El consumo se suma aparte.</p>}
+    <a class="button plan-open" href={plan.href}>Ver guía del plan <span aria-hidden="true">↗</span></a>
   </div>
 </article>
 

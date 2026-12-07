@@ -1,34 +1,43 @@
 ---
 import Shell from '../../layouts/Shell.astro';
+import GuideCard from '../../components/GuideCard.astro';
 import PlanCard from '../../components/PlanCard.astro';
-import { eventList, placeList } from '../../lib/catalog';
-import { makePlans } from '../../lib/plans.mjs';
-import { todayInQuito, timeInQuito } from '../../lib/dates.mjs';
-const [events, places] = await Promise.all([eventList(), placeList()]);
-const plans = makePlans(events, todayInQuito(), timeInQuito(), places);
+import { planCatalog } from '../../lib/plan-catalog';
+import { placeCategories } from '../../lib/places.mjs';
+const { plans, guides: allGuides } = await planCatalog();
+const guides = allGuides.filter(guide => guide.show);
+const types = { ...placeCategories, eventos: 'Eventos' };
+const zones = [...new Set([...guides.map(guide => guide.zone), ...plans.flatMap(plan => plan.zones)])].sort((a, b) => a.localeCompare(b, 'es'));
 ---
-<Shell title="Planes chill en Quito · Arma tu día | QuitoVive" active="planes" description="Planes para una cita o una salida tranquila en Quito. Elige eventos por fecha y adapta el presupuesto a tu grupo.">
+<Shell title="Planes en Quito: museos, cafés y rutas | QuitoVive" active="planes" description="Encuentra planes en Quito con rutas paso a paso, horarios, precios y mapas. Filtra por tipo de actividad, barrio, fecha y presupuesto.">
   <section class="page-head plans-head">
     <div class="wrap">
-      <p class="eyebrow">02 / UN DÍA, A SU RITMO</p>
-      <h1>Menos «¿qué hacemos?».<br /><em>Más salir juntos.</em></h1>
-      <p>Combina una función con un museo, un café o un paseo. También hay itinerarios para los días sin eventos.</p>
-      <div class="plan-stamps" aria-hidden="true"><span>✳ CULTURA</span><span>♡ BUENA COMPAÑÍA</span><span>↗ OTRO AIRE</span></div>
+      <h1>Planes en <em>Quito</em></h1>
+      <p>Elige un museo, un café o un evento y abre el plan para ver las paradas, cómo llegar y cuánto puede costar.</p>
     </div>
   </section>
   <section class="wrap section agenda-section">
     <form id="plan-filters" class="filters plan-filters" hidden>
+      <label>Tipo<select name="tipo"><option value="">Todos</option>{Object.entries(types).map(([value, label]) => <option value={value}>{label}</option>)}</select></label>
+      <label>Barrio o zona<select name="barrio"><option value="">Todos</option>{zones.map(zone => <option value={zone}>{zone}</option>)}</select></label>
       <label>Personas<select name="personas"><option value="1">Solo yo</option><option value="2" selected>2 personas</option><option value="3">3 personas</option><option value="4">4 personas</option></select></label>
       <label>Presupuesto del grupo<select name="presupuesto"><option value="all">Sin límite</option><option value="0">Gratis</option><option value="10">Hasta USD 10</option><option value="20">Hasta USD 20</option><option value="40">Hasta USD 40</option></select></label>
       <label>Extra por persona (USD)<input type="number" name="extra" min="0" max="1000" step="0.5" value="0" /></label>
       <label>Fecha<input type="date" name="dia" /></label>
       <button type="reset" class="clear">Limpiar filtros</button>
     </form>
-    <p class="budget-help">El total suma las entradas y el extra que indiques para comida o transporte. Para ver planes con cafetería al aplicar un tope, añade un estimado de consumo. Los planes con entradas de precio pendiente aparecen con «Sin límite».</p>
+    <p class="budget-help">El presupuesto suma entradas y el extra que indiques por persona. Las guías con café tienen un estimado propio. Para sugerencias con café, añade un extra al filtrar por presupuesto.</p>
     <noscript><p>Activa JavaScript para calcular el presupuesto de tu grupo. Se muestran las entradas para dos personas.</p></noscript>
-    <div class="results-head"><h2>Planes sugeridos para ti</h2><p id="plan-count" aria-live="polite"></p></div>
-    <p id="plan-empty" class="empty" hidden={plans.length > 0}>Por ahora no hay planes para esa fecha o presupuesto. Prueba con otra combinación.</p>
-    <div class="plan-grid">{plans.map(plan => <PlanCard plan={plan} />)}</div>
+    <div class="results-head plan-results"><p id="plan-count" aria-live="polite"></p></div>
+    <p id="plan-empty" class="empty" hidden={plans.length > 0 || guides.length > 0}>Por ahora no hay planes con esos filtros. Prueba con otra combinación.</p>
+    <section data-plan-group class="plan-group" aria-labelledby="guides-title" hidden={!guides.length}>
+      <h2 id="guides-title">Guías de Quito</h2>
+      <div class="plan-grid guide-grid">{guides.map(guide => <GuideCard guide={guide} />)}</div>
+    </section>
+    <section data-plan-group class="plan-group" aria-labelledby="suggested-title" hidden={!plans.length}>
+      <h2 id="suggested-title">Salidas sugeridas por fecha</h2>
+      <div class="plan-grid">{plans.map(plan => <PlanCard plan={plan} />)}</div>
+    </section>
   </section>
 </Shell>
 <script>
@@ -37,35 +46,79 @@ const plans = makePlans(events, todayInQuito(), timeInQuito(), places);
   document.addEventListener('astro:page-load', () => {
     const form = document.querySelector<HTMLFormElement>('#plan-filters');
     if (!form) return;
-    const cards = [...document.querySelectorAll<HTMLElement>('[data-plan]')];
+    const groups = [...document.querySelectorAll<HTMLElement>('[data-plan-group]')].map(group => ({
+      group, cards: [...group.querySelectorAll<HTMLElement>('[data-plan], [data-guide]')],
+    }));
+    const type = form.querySelector<HTMLSelectElement>('[name=tipo]')!;
+    const zone = form.querySelector<HTMLSelectElement>('[name=barrio]')!;
     const people = form.querySelector<HTMLSelectElement>('[name=personas]')!;
     const budget = form.querySelector<HTMLSelectElement>('[name=presupuesto]')!;
     const extra = form.querySelector<HTMLInputElement>('[name=extra]')!;
     const date = form.querySelector<HTMLInputElement>('[name=dia]')!;
     const today = todayInQuito();
     date.min = today;
-    function update() {
-      const extras = Math.max(0, Math.min(1000, Number(extra.value) || 0));
-      let count = 0;
-      for (const card of cards) {
-        const start = card.dataset.times!.split(',')[0];
-        const next = availablePlanTime(card.dataset.date!, [start]);
-        const cost = card.dataset.cost === '' ? undefined : Number(card.dataset.cost);
-        card.hidden = !next
-          || (!!date.value && date.value !== card.dataset.date)
-          || (budget.value !== 'all' && !planFits(cost, extras, Number(people.value), Number(budget.value), card.dataset.consumption === 'true'));
-        if (!card.hidden) count++;
-        card.querySelector('[data-plan-total]')!.textContent = cost === undefined ? 'Consultar entrada'
-          : `USD ${((cost + extras) * Number(people.value)).toFixed(2)} para ${people.value}`;
-      }
-      document.querySelector('#plan-count')!.textContent = `${count} planes`;
-      document.querySelector<HTMLElement>('#plan-empty')!.hidden = count > 0;
+    function readUrl() {
+      const params = new URLSearchParams(location.search);
+      type.value = params.get('tipo') ?? '';
+      if (type.selectedIndex < 0) type.value = '';
+      zone.value = params.get('barrio') ?? '';
+      if (zone.selectedIndex < 0) zone.value = '';
+      budget.value = params.get('presupuesto') ?? 'all';
+      if (budget.selectedIndex < 0) budget.value = 'all';
+      people.value = params.get('personas') ?? '2';
+      if (people.selectedIndex < 0) people.value = '2';
+      extra.value = params.get('extra') ?? '0';
+      date.value = params.get('dia') ?? '';
+      if (date.value && date.value < today) date.value = '';
     }
+    function update(save: boolean) {
+      const extras = Math.max(0, Math.min(1000, Number(extra.value) || 0));
+      const groupSize = Number(people.value);
+      const weekday = date.value ? new Date(`${date.value}T12:00:00Z`).getUTCDay() : undefined;
+      let count = 0;
+      for (const { group, cards } of groups) {
+        let visible = 0;
+        for (const card of cards) {
+          const { times, date: planDate, days, types, zones, consumption } = card.dataset;
+          const cost = card.dataset.cost === '' ? undefined : Number(card.dataset.cost);
+          const expense = Math.max(extras, Number(consumption) || 0);
+          card.hidden = Boolean(
+            (times && planDate && !availablePlanTime(planDate, times.split(',')))
+            || (planDate && planDate < today)
+            || (date.value && planDate && planDate !== date.value)
+            || (weekday !== undefined && days && !days.split('|').includes(String(weekday)))
+            || (type.value && !types?.split('|').includes(type.value))
+            || (zone.value && !zones?.split('|').includes(zone.value))
+            || (budget.value !== 'all' && !planFits(cost, expense, groupSize, Number(budget.value), consumption === 'true')),
+          );
+          if (!card.hidden) visible++;
+          const total = card.querySelector('[data-plan-total]');
+          if (total) total.textContent = cost === undefined ? 'Consultar entrada' : `USD ${((cost + extras) * groupSize).toFixed(2)} para ${groupSize}`;
+        }
+        group.hidden = visible === 0;
+        count += visible;
+      }
+      document.querySelector('#plan-count')!.textContent = count === 1 ? '1 plan' : `${count} planes`;
+      document.querySelector<HTMLElement>('#plan-empty')!.hidden = count > 0;
+      if (!save) return;
+      const params = new URLSearchParams();
+      if (type.value) params.set('tipo', type.value);
+      if (zone.value) params.set('barrio', zone.value);
+      if (budget.value !== 'all') params.set('presupuesto', budget.value);
+      if (people.value !== '2') params.set('personas', people.value);
+      if (extras) params.set('extra', String(extras));
+      if (date.value) params.set('dia', date.value);
+      history.replaceState(history.state, '', location.pathname + (params.size ? '?' + params : ''));
+    }
+    readUrl();
     form.hidden = false;
-    update();
-    form.addEventListener('input', update);
+    update(false);
+    form.addEventListener('input', () => update(true));
     form.addEventListener('submit', event => event.preventDefault());
-    form.addEventListener('reset', () => queueMicrotask(update));
+    form.addEventListener('reset', () => queueMicrotask(() => update(true)));
+    const onHistory = () => { readUrl(); update(false); };
+    window.addEventListener('popstate', onHistory);
+    document.addEventListener('astro:before-swap', () => window.removeEventListener('popstate', onHistory), { once: true });
   });
 </script>
 

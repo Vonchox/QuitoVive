@@ -1,0 +1,83 @@
+---
+import EventVisual from '../../../components/EventVisual.astro';
+import SharePlan from '../../../components/SharePlan.astro';
+import Shell from '../../../layouts/Shell.astro';
+import { formatDate } from '../../../lib/dates.mjs';
+import { eventAction } from '../../../lib/event-links.mjs';
+import { planCatalog, type SuggestedPlan } from '../../../lib/plan-catalog';
+import { directionsLink, placeHours } from '../../../lib/places.mjs';
+import { sitePath } from '../../../lib/paths';
+
+export async function getStaticPaths() {
+  return (await planCatalog()).plans.map(plan => ({ params: { id: plan.id }, props: { plan } }));
+}
+
+const { plan } = Astro.props as { plan: SuggestedPlan };
+const first = plan.items[0];
+const length = plan.items.at(-1)!.end - first.start;
+const span = [length >= 60 && `${Math.floor(length / 60)} h`, length % 60 > 0 && `${length % 60} min`].filter(Boolean).join(' ');
+const stops = plan.items.map((item, index) => {
+  const previous = plan.items[index - 1];
+  const info = item.event?.data ?? item.place.data;
+  return {
+    ...item,
+    summary: info.summary,
+    source: item.event?.data.contentSource ?? info.source,
+    hours: item.place && placeHours(item.place.data, plan.date),
+    action: item.event && eventAction(item.event.data),
+    gap: previous && item.start - previous.end,
+    route: directionsLink(item.query, previous?.query),
+  };
+});
+---
+<Shell title={`${plan.title} · ${formatDate(plan.date)} | QuitoVive`} active="planes" description={stops.map(stop => stop.title).join(' · ')} noindex>
+  <section class="page-head detail-head">
+    <div class="wrap detail-top">
+      <div>
+        <a class="text-link back" href={sitePath('planes/')}>← Volver a Planes</a>
+        <p class="eyebrow"><time datetime={plan.date}>{formatDate(plan.date)}</time> · {span} aprox.</p>
+        <h1>{plan.title}</h1>
+        <p>{stops.map(stop => stop.title).join(' · ')}</p>
+      </div>
+      <EventVisual info={first.visual} eager />
+    </div>
+  </section>
+  <div class="wrap section detail-grid guide-detail">
+    <div class="detail-content">
+      <section aria-labelledby="route-title">
+        <h2 id="route-title">Tu itinerario</h2>
+        <ol class="guide-stops">
+          {stops.map((stop, index) => <li>
+            <article>
+              <p class="eyebrow"><time datetime={stop.time}>{stop.time}</time> · {stop.label}</p>
+              <h3>{stop.title}</h3>
+              <p class="muted">{stop.address}{stop.zone && ` · ${stop.zone}`}</p>
+              <p>{stop.summary}</p>
+              <p>{index === 0 ? 'Empieza en esta parada. Abre Maps para calcular el trayecto desde tu ubicación.' : `Tienes unos ${stop.gap} min entre el final estimado de la parada anterior y el inicio de esta. Consulta el tiempo de traslado para el medio que elijas.`}</p>
+              {stop.hours && <p><strong>Horario del lugar.</strong> {stop.hours.open}–{stop.hours.close}{stop.hours.lastEntry && ` · último ingreso ${stop.hours.lastEntry}`}. Visita estimada de {stop.place.data.durationMinutes} min.</p>}
+              {stop.place?.data.note && <p>{stop.place.data.note}</p>}
+              <p><strong>Precio.</strong> {stop.event?.data.price ?? (stop.cost === undefined ? 'Consulta con el lugar.' : stop.cost === 0 ? 'Sin costo de entrada.' : `USD ${stop.cost.toFixed(2)} por persona.`)} {stop.consumption && 'Consumo según carta.'}</p>
+              {stop.alternatives.length > 0 && <p>Otras funciones compatibles con el recorrido · {stop.alternatives.map((option, i) =>
+                <>{i > 0 && ' · '}<a href={sitePath(`agenda/${option.event.id}/`)}><time datetime={option.time}>{option.time}</time></a></>)}</p>}
+              <div class="guide-links">
+                <a class="text-link" href={stop.route} target="_blank" rel="noopener noreferrer">{index === 0 ? 'Cómo llegar en Maps' : 'Ver tramo en Maps'} ↗</a>
+                <a class="text-link" href={stop.href}>{stop.event ? 'Ver evento' : 'Ver lugar'} ↗</a>
+                {stop.action && <a class="text-link" href={stop.action.url}>{stop.action.label} ↗</a>}
+              </div>
+              <p class="source-note"><small><a href={stop.source.url}>Fuente</a> · <time datetime={stop.source.checked}>{formatDate(stop.source.checked)}</time></small></p>
+            </article>
+          </li>)}
+        </ol>
+      </section>
+    </div>
+    <aside class="info-box">
+      <h2>Antes de salir</h2>
+      <dl>
+        <dt>Entradas por persona</dt><dd>{plan.cost === undefined ? 'Hay precios por confirmar. Consulta cada parada.' : `USD ${plan.cost.toFixed(2)}`}</dd>
+        <dt>Comida y transporte</dt><dd>Van aparte. Puedes añadir un estimado al calcular el presupuesto en Planes.</dd>
+        <dt>Si cambia el horario</dt><dd>Consulta cada lugar o evento. En <a href={sitePath('planes/')}>Planes</a> puedes buscar otra salida de la misma zona.</dd>
+      </dl>
+      <SharePlan title={`${plan.title} · ${formatDate(plan.date)}`} />
+    </aside>
+  </div>
+</Shell>

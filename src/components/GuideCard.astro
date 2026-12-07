@@ -1,0 +1,17 @@
+---
+import EventVisual from './EventVisual.astro';
+import { formatDate } from '../lib/dates.mjs';
+import { sitePath } from '../lib/paths';
+import type { PublishedGuide } from '../lib/plan-catalog';
+const { guide } = Astro.props as { guide: PublishedGuide };
+const href = sitePath(`planes/guia/${guide.id}/`);
+---
+<article class="event-card plan-card" data-guide data-date={guide.date} data-days={guide.weekdays?.join('|')} data-types={guide.types.join('|')} data-zones={guide.zone} data-cost={guide.admission} data-consumption={guide.consumption ?? 0}>
+  <a class="plan-cover" href={href} aria-label={`Ver ${guide.title}`}><EventVisual info={guide.visual} /></a>
+  <div class="card-body">
+    <div class="card-meta"><span>{guide.zone}</span><span>{guide.date ? formatDate(guide.date) : guide.duration}</span></div>
+    <h3>{guide.title}</h3>
+    <p>{guide.summary}</p>
+    <a class="button plan-open" href={href}>Ver guía del plan <span aria-hidden="true">↗</span></a>
+  </div>
+</article>

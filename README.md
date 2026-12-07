@@ -19,6 +19,20 @@ Astro genera el sitio en `dist/`. `npm run preview` sirve esa compilación local
 
 GitHub Actions publica en GitHub Pages cuando cambian el código, el contenido o la configuración en `main`. El resultado de cada publicación aparece en el [flujo de publicación](https://github.com/Vonchox/QuitoVive/actions/workflows/pages.yml).
 
+## Google y dominio propio
+
+1. En Google Search Console, crea una propiedad de **Prefijo de la URL** para `https://vonchox.github.io/QuitoVive/` y elige la verificación mediante etiqueta HTML.
+2. Copia el valor del atributo `content` de la etiqueta que entrega Google a la variable de repositorio `GOOGLE_SITE_VERIFICATION` en **Settings → Secrets and variables → Actions → Variables**. Tras publicar una compilación con ese valor, pulsa **Verificar** en Search Console.
+3. Envía `https://vonchox.github.io/QuitoVive/sitemap.xml` en **Sitemaps**. Desde **Inspección de URLs** solicita la indexación de Inicio y consulta el estado de las guías. El mapa reúne las páginas principales, las guías disponibles y los eventos vigentes.
+4. Al comprar un dominio, verifícalo en GitHub Pages, añade el dominio al repositorio, configura el DNS según GitHub y activa HTTPS. Define `QUITOVIVE_SITE_URL` con la URL pública completa, por ejemplo `https://ejemplo.com/`, y vuelve a publicar. La compilación ajusta los enlaces, los recursos, las URLs canónicas, `sitemap.xml` y `robots.txt` a esa dirección. Comprueba en ambos dominios los enlaces de Inicio, Agenda y las fichas.
+5. Verifica el dominio propio en Search Console con el registro TXT de Google y envía el mapa con la nueva dirección.
+
+[Configurar el dominio en GitHub Pages](https://docs.github.com/es/pages/configuring-a-custom-domain-for-your-github-pages-site/managing-a-custom-domain-for-your-github-pages-site) · [Verificar la propiedad en Google](https://support.google.com/webmasters/answer/9008080?hl=es)
+
+## Guías de planes
+
+Edita las rutas revisadas en `src/lib/guides.ts`. Cada parada incluye un punto de llegada, indicaciones, presupuesto y fuente. Registra la fecha de consulta al actualizar horarios o precios. Las salidas sugeridas se calculan con la Agenda y el catálogo de Explorar. Sus URLs corresponden a una combinación y fecha de la publicación vigente.
+
 ## Scraping semanal
 
 El flujo de publicación ejecuta `npm run scrape` cada jueves a las 07:17 de Quito (12:17 UTC), con posible retraso de GitHub Actions. También se puede ejecutar desde **Actions → Publicar QuitoVive → Run workflow**. Tras las pruebas y la compilación, guarda los cambios y despliega en el mismo flujo.

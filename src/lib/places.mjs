@@ -24,6 +24,15 @@ export function mapLink(location) {
   return 'https://www.google.com/maps/search/?api=1&query=' + encodeURIComponent(location + ', Quito, Ecuador');
 }
 
+export function directionsLink(destination, origin, mode, waypoints = []) {
+  const inQuito = location => `${location}, Quito, Ecuador`;
+  const params = new URLSearchParams({ api: '1', destination: inQuito(destination) });
+  if (origin) params.set('origin', inQuito(origin));
+  if (mode) params.set('travelmode', mode);
+  if (waypoints.length) params.set('waypoints', waypoints.map(inQuito).join('|'));
+  return `https://www.google.com/maps/dir/?${params}`;
+}
+
 export function mapCategoryLink(category) {
   const query = category ? placeCategories[category] + ' en Quito, Ecuador' : 'lugares turísticos, librerías y cafeterías en Quito, Ecuador';
   return 'https://www.google.com/maps/search/?api=1&query=' + encodeURIComponent(query);

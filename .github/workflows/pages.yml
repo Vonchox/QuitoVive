@@ -52,6 +52,9 @@ jobs:
         continue-on-error: true
         run: npm run scrape:places
       - run: npm run build
+        env:
+          QUITOVIVE_SITE_URL: ${{ vars.QUITOVIVE_SITE_URL }}
+          GOOGLE_SITE_VERIFICATION: ${{ vars.GOOGLE_SITE_VERIFICATION }}
       - name: Guardar catálogo validado
         if: github.event_name != 'push'
         run: |
