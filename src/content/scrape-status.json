@@ -1,6 +1,6 @@
 {
-  "lastAttempt": "2026-12-04",
-  "lastSuccess": "2026-12-04",
+  "lastAttempt": "2026-12-11",
+  "lastSuccess": "2026-12-11",
   "status": "partial",
   "source": "https://visitquito.ec/es/eventos/",
   "sources": [
@@ -17,8 +17,8 @@
       "name": "Casa de la Música",
       "url": "https://www.casadelamusica.ec/programacion",
       "status": "ok",
-      "count": 11,
-      "lastSuccess": "2026-12-04"
+      "count": 10,
+      "lastSuccess": "2026-12-11"
     },
     {
       "id": "teatrosucre",
@@ -29,7 +29,7 @@
       "lastSuccess": "2026-11-25"
     }
   ],
-  "discovered": 11,
+  "discovered": 10,
   "withImages": 19,
   "withDescriptions": 17,
   "warnings": [
