@@ -1155,23 +1155,26 @@
     ],
     "artists": [],
     "access": "paid",
-    "price": "El encanto musical de Viena regresa a Quito. La Casa de la Música y la Orquesta Sinfónica Nacional del Ecuador presentan su tradicional CONCIERTO DE AÑO NUEVO. Celebra el inicio del año con la alegría y el carácter festivo de los valses, polcas y marchas de la dinastía Strauss, interpretados por la ",
+    "price": "Valor butaca baja $40 y butaca alta $30 + $1,75 de tarifa de servicio (se aplica a todas las formas de pago).",
     "priceSource": "https://www.casadelamusica.ec/programacion/primera-funcion-concierto-de-anio-nuevo-2026",
     "tickets": "https://boletos.casadelamusica.ec/ev/primera-funcion-concierto-de-anio-nuevo-",
     "website": "https://www.casadelamusica.ec/programacion/primera-funcion-concierto-de-anio-nuevo-2026",
     "contentSource": {
       "name": "Casa de la Música",
       "url": "https://www.casadelamusica.ec/programacion/primera-funcion-concierto-de-anio-nuevo-2026",
-      "checked": "2026-12-17"
+      "checked": "2026-12-24"
     },
     "source": {
       "name": "Casa de la Música · Programación",
       "url": "https://www.casadelamusica.ec/programacion",
-      "checked": "2026-12-17"
+      "checked": "2026-12-24"
     },
     "status": "scheduled",
     "featured": false,
-    "imported": "casamusica"
+    "imported": "casamusica",
+    "description": [
+      "El encanto musical de Viena regresa a Quito. La Casa de la Música y la Orquesta Sinfónica Nacional del Ecuador presentan su tradicional CONCIERTO DE AÑO NUEVO. Celebra el inicio del año con la alegría y el carácter festivo de los valses, polcas y marchas de la dinastía Strauss, interpretados por la Orquesta Sinfónica Nacional del Ecuador bajo la dirección del maestro David Harutyunyan."
+    ]
   },
   {
     "id": "casamusica-segunda-funcion-concierto-de-anio-nuevo-2026",
@@ -1196,23 +1199,26 @@
     ],
     "artists": [],
     "access": "paid",
-    "price": "El encanto musical de Viena regresa a Quito. La Casa de la Música y la Orquesta Sinfónica Nacional del Ecuador presentan su tradicional CONCIERTO DE AÑO NUEVO. Celebra el inicio del año con la alegría y el carácter festivo de los valses, polcas y marchas de la dinastía Strauss, interpretados por la ",
+    "price": "Valor butaca baja $40 y butaca alta $30 + $1,75 de tarifa de servicio (se aplica a todas las formas de pago).",
     "priceSource": "https://www.casadelamusica.ec/programacion/segunda-funcion-concierto-de-anio-nuevo-2026",
     "tickets": "https://boletos.casadelamusica.ec/ev/segunda-funcion-concierto-de-anio-nuevo-",
     "website": "https://www.casadelamusica.ec/programacion/segunda-funcion-concierto-de-anio-nuevo-2026",
     "contentSource": {
       "name": "Casa de la Música",
       "url": "https://www.casadelamusica.ec/programacion/segunda-funcion-concierto-de-anio-nuevo-2026",
-      "checked": "2026-12-17"
+      "checked": "2026-12-24"
     },
     "source": {
       "name": "Casa de la Música · Programación",
       "url": "https://www.casadelamusica.ec/programacion",
-      "checked": "2026-12-17"
+      "checked": "2026-12-24"
     },
     "status": "scheduled",
     "featured": false,
-    "imported": "casamusica"
+    "imported": "casamusica",
+    "description": [
+      "El encanto musical de Viena regresa a Quito. La Casa de la Música y la Orquesta Sinfónica Nacional del Ecuador presentan su tradicional CONCIERTO DE AÑO NUEVO. Celebra el inicio del año con la alegría y el carácter festivo de los valses, polcas y marchas de la dinastía Strauss, interpretados por la Orquesta Sinfónica Nacional del Ecuador bajo la dirección del maestro David Harutyunyan."
+    ]
   },
   {
     "id": "casamusica-dominic-miller-en-ecuador",
@@ -1245,12 +1251,12 @@
     "contentSource": {
       "name": "Casa de la Música",
       "url": "https://www.casadelamusica.ec/programacion/dominic-miller-en-ecuador",
-      "checked": "2026-12-17"
+      "checked": "2026-12-24"
     },
     "source": {
       "name": "Casa de la Música · Programación",
       "url": "https://www.casadelamusica.ec/programacion",
-      "checked": "2026-12-17"
+      "checked": "2026-12-24"
     },
     "status": "scheduled",
     "featured": false,
@@ -1290,12 +1296,12 @@
     "contentSource": {
       "name": "Casa de la Música",
       "url": "https://www.casadelamusica.ec/programacion/clase-magistral-con-dominic-miller",
-      "checked": "2026-12-17"
+      "checked": "2026-12-24"
     },
     "source": {
       "name": "Casa de la Música · Programación",
       "url": "https://www.casadelamusica.ec/programacion",
-      "checked": "2026-12-17"
+      "checked": "2026-12-24"
     },
     "status": "scheduled",
     "featured": false,
@@ -1585,12 +1591,12 @@
     "contentSource": {
       "name": "Casa de la Música",
       "url": "https://www.casadelamusica.ec/programacion/vintage-vibes",
-      "checked": "2026-12-17"
+      "checked": "2026-12-24"
     },
     "source": {
       "name": "Casa de la Música · Programación",
       "url": "https://www.casadelamusica.ec/programacion",
-      "checked": "2026-12-17"
+      "checked": "2026-12-24"
     },
     "status": "scheduled",
     "featured": false,
@@ -1605,7 +1611,7 @@
       "La Casa de la Música y WT Shows presentan el FESTIVAL DE TRÍOS, un maravilloso encuentro del Trío Pambil, Trío Valentino y Trío Los Ramary."
     ],
     "image": {
-      "url": "https://images.squarespace-cdn.com/content/v1/5477b6e0e4b07ec2525f51b0/1797443977235-6GDHPPCG1KMDNLD430HD/Gemini_Generated_Image_97b2f614ca5f8152.jpeg",
+      "url": "https://images.squarespace-cdn.com/content/v1/5477b6e0e4b07ec2525f51b0/1797958373395-UM3ZPVVXPCKC3D78V7C1/23-PROGRAMACION-FESTIVAL-DE-TRIOS.jpg",
       "alt": "Afiche de Festival de Tríos",
       "credit": "Casa de la Música",
       "source": "https://www.casadelamusica.ec/programacion/festival-de-trios-2026"
@@ -1622,19 +1628,190 @@
     ],
     "artists": [],
     "access": "paid",
-    "price": "Valor butaca baja $40 y butaca alta $30 $35 + $1,75 de tarifa de servicio (se aplica a todas las formas de pago).",
+    "price": "Valor butaca baja $40 y butaca alta $30 + $1,75 de tarifa de servicio (se aplica a todas las formas de pago).",
     "priceSource": "https://www.casadelamusica.ec/programacion/festival-de-trios-2026",
     "tickets": "https://boletos.casadelamusica.ec/ev/festival-de-trios",
     "website": "https://www.casadelamusica.ec/programacion/festival-de-trios-2026",
     "contentSource": {
       "name": "Casa de la Música",
       "url": "https://www.casadelamusica.ec/programacion/festival-de-trios-2026",
-      "checked": "2026-12-17"
+      "checked": "2026-12-24"
     },
     "source": {
       "name": "Casa de la Música · Programación",
       "url": "https://www.casadelamusica.ec/programacion",
-      "checked": "2026-12-17"
+      "checked": "2026-12-24"
+    },
+    "status": "scheduled",
+    "featured": false,
+    "imported": "casamusica"
+  },
+  {
+    "id": "casamusica-ipalpiti-orchestra-of-international-laureates",
+    "title": "Ipalpiti: Orchestra of International Laureates",
+    "category": "Música",
+    "summary": "Música en vivo en la Casa de la Música.",
+    "description": [
+      "La Casa de la Música presenta IPALPITI: ORCHESTRA OF INTERNATIONAL LAUREATES, una agrupación que reúne a músicos laureados de distintas nacionalidades, cuyas trayectorias están vinculadas a importantes orquestas del mundo. Esta orquesta cosmopolita congrega a intérpretes provenientes de Europa, Asia y América. El programa incluye obras de Purcell, Mendelssohn, Waxman, Schuman, entre otros."
+    ],
+    "image": {
+      "url": "https://images.squarespace-cdn.com/content/v1/5477b6e0e4b07ec2525f51b0/1797539027283-O1JU0ND3NGVLQQ0YACWW/ipalpiti.jpg",
+      "alt": "Afiche de Ipalpiti: Orchestra of International Laureates",
+      "credit": "Casa de la Música",
+      "source": "https://www.casadelamusica.ec/programacion/ipalpiti-orchestra-of-international-laureates"
+    },
+    "venue": "Casa de la Música",
+    "organizer": "Casa de la Música",
+    "sessions": [
+      {
+        "date": "2027-01-30",
+        "times": [
+          "19:00"
+        ]
+      }
+    ],
+    "artists": [],
+    "access": "unknown",
+    "tickets": "https://boletos.casadelamusica.ec/ev/ipalpiti-orchestra-of-international-laureates",
+    "website": "https://www.casadelamusica.ec/programacion/ipalpiti-orchestra-of-international-laureates",
+    "contentSource": {
+      "name": "Casa de la Música",
+      "url": "https://www.casadelamusica.ec/programacion/ipalpiti-orchestra-of-international-laureates",
+      "checked": "2026-12-24"
+    },
+    "source": {
+      "name": "Casa de la Música · Programación",
+      "url": "https://www.casadelamusica.ec/programacion",
+      "checked": "2026-12-24"
+    },
+    "status": "scheduled",
+    "featured": false,
+    "imported": "casamusica"
+  },
+  {
+    "id": "casamusica-primera-funcion-mozart-para-pequenos-oidos",
+    "title": "Primera función: Mozart para pequeños oídos",
+    "category": "Música",
+    "summary": "Música en vivo en la Casa de la Música.",
+    "description": [
+      "En su espacio Domingo Chiquito, la Casa de la Música presenta MOZART PARA PEQUEÑOS OÍDOS una experiencia musical diseñada especialmente para bebés y sus familias con el ensamble de cámara Concierto UIo. Descubre el universo de Wolfgang Amadeus Mozart a través de la calidez de las cuerdas y la sonoridad envolvente del vibráfono. Para bebés de 0 a 3 años, acompañados por sus padres o familiares."
+    ],
+    "image": {
+      "url": "https://images.squarespace-cdn.com/content/v1/5477b6e0e4b07ec2525f51b0/1797542317470-KKMUWSTAE8T8IVB1B89P/31-BOLETOS-MOZART-PARA-BEBES.jpg",
+      "alt": "Afiche de Primera función: Mozart para pequeños oídos",
+      "credit": "Casa de la Música",
+      "source": "https://www.casadelamusica.ec/programacion/primera-funcion-mozart-para-pequenos-oidos"
+    },
+    "venue": "Casa de la Música",
+    "organizer": "Casa de la Música",
+    "sessions": [
+      {
+        "date": "2027-01-31",
+        "times": [
+          "11:00"
+        ]
+      }
+    ],
+    "artists": [],
+    "access": "paid",
+    "price": "Sala de Recitales 11h00 Valor: bebé y adulto: $25 + $1,75 de tarifa de servicio (se aplica a todas las formas de pago). Valor: acompañante: $10 + $1,75 de tarifa de servicio (se aplica a todas las formas de pago).",
+    "priceSource": "https://www.casadelamusica.ec/programacion/primera-funcion-mozart-para-pequenos-oidos",
+    "tickets": "https://boletos.casadelamusica.ec/ev/primera-funcion-mozart-para-pequenos-oidos",
+    "website": "https://www.casadelamusica.ec/programacion/primera-funcion-mozart-para-pequenos-oidos",
+    "contentSource": {
+      "name": "Casa de la Música",
+      "url": "https://www.casadelamusica.ec/programacion/primera-funcion-mozart-para-pequenos-oidos",
+      "checked": "2026-12-24"
+    },
+    "source": {
+      "name": "Casa de la Música · Programación",
+      "url": "https://www.casadelamusica.ec/programacion",
+      "checked": "2026-12-24"
+    },
+    "status": "scheduled",
+    "featured": false,
+    "imported": "casamusica"
+  },
+  {
+    "id": "casamusica-segunda-funcion-mozart-para-pequenos-oidos",
+    "title": "Segunda función: Mozart para pequeños oídos",
+    "category": "Música",
+    "summary": "Música en vivo en la Casa de la Música.",
+    "description": [
+      "En su espacio Domingo Chiquito, la Casa de la Música presenta MOZART PARA PEQUEÑOS OÍDOS una experiencia musical diseñada especialmente para bebés y sus familias con el ensamble de cámara Concierto UIo. Descubre el universo de Wolfgang Amadeus Mozart a través de la calidez de las cuerdas y la sonoridad envolvente del vibráfono. Para bebés de 0 a 3 años, acompañados por sus padres o familiares."
+    ],
+    "image": {
+      "url": "https://images.squarespace-cdn.com/content/v1/5477b6e0e4b07ec2525f51b0/1797542317470-KKMUWSTAE8T8IVB1B89P/31-BOLETOS-MOZART-PARA-BEBES.jpg",
+      "alt": "Afiche de Segunda función: Mozart para pequeños oídos",
+      "credit": "Casa de la Música",
+      "source": "https://www.casadelamusica.ec/programacion/segunda-funcion-mozart-para-pequenos-oidos"
+    },
+    "venue": "Casa de la Música",
+    "organizer": "Casa de la Música",
+    "sessions": [
+      {
+        "date": "2027-01-31",
+        "times": [
+          "12:30"
+        ]
+      }
+    ],
+    "artists": [],
+    "access": "paid",
+    "price": "Sala de Recitales 12h30 Valor: bebé y adulto: $25 + $1,75 de tarifa de servicio (se aplica a todas las formas de pago). Valor: acompañante: $10 + $1,75 de tarifa de servicio (se aplica a todas las formas de pago).",
+    "priceSource": "https://www.casadelamusica.ec/programacion/segunda-funcion-mozart-para-pequenos-oidos",
+    "tickets": "https://boletos.casadelamusica.ec/ev/segunda-funcion-mozart-para-pequenos-oidos",
+    "website": "https://www.casadelamusica.ec/programacion/segunda-funcion-mozart-para-pequenos-oidos",
+    "contentSource": {
+      "name": "Casa de la Música",
+      "url": "https://www.casadelamusica.ec/programacion/segunda-funcion-mozart-para-pequenos-oidos",
+      "checked": "2026-12-24"
+    },
+    "source": {
+      "name": "Casa de la Música · Programación",
+      "url": "https://www.casadelamusica.ec/programacion",
+      "checked": "2026-12-24"
+    },
+    "status": "scheduled",
+    "featured": false,
+    "imported": "casamusica"
+  },
+  {
+    "id": "casamusica-triple-concierto-de-beethoven-2026",
+    "title": "Triple Concierto de Beethoven",
+    "category": "Música",
+    "summary": "Música en vivo en la Casa de la Música.",
+    "description": [
+      "La Casa de la Música y la Orquesta Sinfónica Nacional del Ecuador presentan el Concierto para violín, violonchelo y piano en do mayor, Op. 56, también conocido como Triple Concierto de Ludwig van Beethoven, bajo la dirección del maestro Davit Harutyunyan y con la participación como solistas de Boris Borgolotto (violín), Francisco Vila (violonchelo) y Jeong Heum Yeon (piano). El programa también incluye el Doble concierto en mi menor, Op. 88 de Max Bruch con la participación de Andrey Baranov (violín) y Loan Cazal (viola)."
+    ],
+    "image": {
+      "url": "https://images.squarespace-cdn.com/content/v1/5477b6e0e4b07ec2525f51b0/1797543639417-LMIG975F8Q9VFDC5I1P1/02-Obra-Triple-Concierto.png",
+      "alt": "Afiche de Triple Concierto de Beethoven",
+      "credit": "Casa de la Música",
+      "source": "https://www.casadelamusica.ec/programacion/triple-concierto-de-beethoven-2026"
+    },
+    "venue": "Casa de la Música",
+    "organizer": "Casa de la Música",
+    "sessions": [
+      {
+        "date": "2027-02-04",
+        "times": [
+          "20:00"
+        ]
+      }
+    ],
+    "artists": [],
+    "access": "unknown",
+    "website": "https://www.casadelamusica.ec/programacion/triple-concierto-de-beethoven-2026",
+    "contentSource": {
+      "name": "Casa de la Música",
+      "url": "https://www.casadelamusica.ec/programacion/triple-concierto-de-beethoven-2026",
+      "checked": "2026-12-24"
+    },
+    "source": {
+      "name": "Casa de la Música · Programación",
+      "url": "https://www.casadelamusica.ec/programacion",
+      "checked": "2026-12-24"
     },
     "status": "scheduled",
     "featured": false,
